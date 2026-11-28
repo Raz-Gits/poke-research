@@ -309,13 +309,13 @@
     "retail_pack_price": 4.99,
     "packs_per_etb": 9,
     "etb_price": 92.0,
-    "ev_per_pack": 1.6625940713765182,
-    "pack_signal_pct": -0.7229009881039136,
-    "ev_per_etb": 14.963346642388663,
-    "etb_signal_pct": -0.8373549278001233,
-    "signal_pct": -0.8373549278001233,
-    "avg_loss_per_pack": 4.337405928623482,
-    "raw_value_per_pack": 1.6625940713765182
+    "ev_per_pack": 1.6433574097593342,
+    "pack_signal_pct": -0.7261070983734443,
+    "ev_per_etb": 14.790216687834008,
+    "etb_signal_pct": -0.839236775132239,
+    "signal_pct": -0.839236775132239,
+    "avg_loss_per_pack": 4.356642590240666,
+    "raw_value_per_pack": 1.6433574097593342
   },
   {
     "set_id": "sv9",
