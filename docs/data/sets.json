@@ -240,27 +240,6 @@
     "raw_value_per_pack": 2.5965845120695303
   },
   {
-    "set_id": "me3",
-    "name": "Perfect Order",
-    "series": "Mega Evolution",
-    "release_date": "2026-03-27",
-    "printed_total": 88,
-    "total": 124,
-    "logo": "https://images.scrydex.com/pokemon/me3-logo/logo",
-    "symbol": "https://images.scrydex.com/pokemon/me3-symbol/symbol",
-    "pack_price": 6.0,
-    "retail_pack_price": 4.99,
-    "packs_per_etb": 9,
-    "etb_price": 90.0,
-    "ev_per_pack": 1.8066233438383847,
-    "pack_signal_pct": -0.6988961093602692,
-    "ev_per_etb": 16.25961009454546,
-    "etb_signal_pct": -0.8193376656161615,
-    "signal_pct": -0.8193376656161615,
-    "avg_loss_per_pack": 4.1933766561616155,
-    "raw_value_per_pack": 1.8066233438383847
-  },
-  {
     "set_id": "me2pt5",
     "name": "Ascended Heroes",
     "series": "Mega Evolution",
@@ -288,13 +267,13 @@
         "listings": 909
       }
     },
-    "ev_per_pack": 3.5786831245723834,
-    "pack_signal_pct": -0.736473996717792,
-    "ev_per_etb": 32.20814812115145,
-    "etb_signal_pct": -0.8227887311078325,
-    "signal_pct": -0.8227887311078325,
-    "avg_loss_per_pack": 10.001316875427616,
-    "raw_value_per_pack": 3.5786831245723834
+    "ev_per_pack": 3.610737010978586,
+    "pack_signal_pct": -0.7341136221665254,
+    "ev_per_etb": 32.49663309880727,
+    "etb_signal_pct": -0.8212014685072502,
+    "signal_pct": -0.8212014685072502,
+    "avg_loss_per_pack": 9.969262989021415,
+    "raw_value_per_pack": 3.610737010978586
   },
   {
     "set_id": "me4",
@@ -388,5 +367,26 @@
     "signal_pct": -0.8692748262256393,
     "avg_loss_per_pack": 7.5969077313713695,
     "raw_value_per_pack": 3.0230922686286297
+  },
+  {
+    "set_id": "me3",
+    "name": "Perfect Order",
+    "series": "Mega Evolution",
+    "release_date": "2026-03-27",
+    "printed_total": 88,
+    "total": 124,
+    "logo": "https://images.scrydex.com/pokemon/me3-logo/logo",
+    "symbol": "https://images.scrydex.com/pokemon/me3-symbol/symbol",
+    "pack_price": 6.0,
+    "retail_pack_price": 4.99,
+    "packs_per_etb": 9,
+    "etb_price": 90.0,
+    "ev_per_pack": 0.0,
+    "pack_signal_pct": -1.0,
+    "ev_per_etb": 0.0,
+    "etb_signal_pct": -1.0,
+    "signal_pct": -1.0,
+    "avg_loss_per_pack": 6.0,
+    "raw_value_per_pack": 0.0
   }
 ]
