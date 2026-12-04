@@ -252,13 +252,49 @@
     "retail_pack_price": 4.99,
     "packs_per_etb": 9,
     "etb_price": 90.0,
-    "ev_per_pack": 1.8651296625252525,
-    "pack_signal_pct": -0.6891450562457914,
-    "ev_per_etb": 16.786166962727272,
-    "etb_signal_pct": -0.8134870337474749,
-    "signal_pct": -0.8134870337474749,
-    "avg_loss_per_pack": 4.134870337474748,
-    "raw_value_per_pack": 1.8651296625252525
+    "ev_per_pack": 1.8490189923232319,
+    "pack_signal_pct": -0.6918301679461281,
+    "ev_per_etb": 16.641170930909087,
+    "etb_signal_pct": -0.8150981007676769,
+    "signal_pct": -0.8150981007676769,
+    "avg_loss_per_pack": 4.150981007676768,
+    "raw_value_per_pack": 1.8490189923232319
+  },
+  {
+    "set_id": "me2pt5",
+    "name": "Ascended Heroes",
+    "series": "Mega Evolution",
+    "release_date": "2026-01-30",
+    "printed_total": 217,
+    "total": 295,
+    "logo": "https://images.scrydex.com/pokemon/me2pt5-logo/logo",
+    "symbol": "https://images.scrydex.com/pokemon/me2pt5-symbol/symbol",
+    "pack_price": 13.58,
+    "retail_pack_price": 4.99,
+    "packs_per_etb": 9,
+    "etb_price": 181.75,
+    "sealed": {
+      "as_of": "2026-06-18",
+      "pack": {
+        "price": 13.58,
+        "change_24h": -21.46,
+        "sold_today": 23,
+        "listings": 15725
+      },
+      "etb": {
+        "price": 181.75,
+        "change_24h": 0.4,
+        "sold_today": 14,
+        "listings": 909
+      }
+    },
+    "ev_per_pack": 3.710180326332364,
+    "pack_signal_pct": -0.726790844894524,
+    "ev_per_etb": 33.391622936991276,
+    "etb_signal_pct": -0.8162771777882186,
+    "signal_pct": -0.8162771777882186,
+    "avg_loss_per_pack": 9.869819673667635,
+    "raw_value_per_pack": 3.710180326332364
   },
   {
     "set_id": "me4",
@@ -273,13 +309,13 @@
     "retail_pack_price": 4.99,
     "packs_per_etb": 9,
     "etb_price": 92.0,
-    "ev_per_pack": 1.6638720377552851,
-    "pack_signal_pct": -0.7226879937074525,
-    "ev_per_etb": 14.974848339797566,
-    "etb_signal_pct": -0.8372299093500265,
-    "signal_pct": -0.8372299093500265,
-    "avg_loss_per_pack": 4.336127962244715,
-    "raw_value_per_pack": 1.6638720377552851
+    "ev_per_pack": 1.6427588482860997,
+    "pack_signal_pct": -0.7262068586189834,
+    "ev_per_etb": 14.784829634574898,
+    "etb_signal_pct": -0.8392953300589686,
+    "signal_pct": -0.8392953300589686,
+    "avg_loss_per_pack": 4.3572411517139,
+    "raw_value_per_pack": 1.6427588482860997
   },
   {
     "set_id": "sv9",
@@ -352,41 +388,5 @@
     "signal_pct": -0.8692748262256393,
     "avg_loss_per_pack": 7.5969077313713695,
     "raw_value_per_pack": 3.0230922686286297
-  },
-  {
-    "set_id": "me2pt5",
-    "name": "Ascended Heroes",
-    "series": "Mega Evolution",
-    "release_date": "2026-01-30",
-    "printed_total": 217,
-    "total": 295,
-    "logo": "https://images.scrydex.com/pokemon/me2pt5-logo/logo",
-    "symbol": "https://images.scrydex.com/pokemon/me2pt5-symbol/symbol",
-    "pack_price": 13.58,
-    "retail_pack_price": 4.99,
-    "packs_per_etb": 9,
-    "etb_price": 181.75,
-    "sealed": {
-      "as_of": "2026-06-18",
-      "pack": {
-        "price": 13.58,
-        "change_24h": -21.46,
-        "sold_today": 23,
-        "listings": 15725
-      },
-      "etb": {
-        "price": 181.75,
-        "change_24h": 0.4,
-        "sold_today": 14,
-        "listings": 909
-      }
-    },
-    "ev_per_pack": 0.0,
-    "pack_signal_pct": -1.0,
-    "ev_per_etb": 0.0,
-    "etb_signal_pct": -1.0,
-    "signal_pct": -1.0,
-    "avg_loss_per_pack": 13.58,
-    "raw_value_per_pack": 0.0
   }
 ]
