@@ -14,20 +14,6 @@
   "etb_price": 135.0
  },
  {
-  "set_id": "sv8pt5",
-  "name": "Prismatic Evolutions",
-  "series": "Scarlet & Violet",
-  "release_date": "2025-01-17",
-  "printed_total": 131,
-  "total": 180,
-  "logo": "https://images.pokemontcg.io/sv8pt5/logo.png",
-  "symbol": "https://images.pokemontcg.io/sv8pt5/symbol.png",
-  "pack_price": 18.0,
-  "retail_pack_price": 4.99,
-  "packs_per_etb": 9,
-  "etb_price": 155.0
- },
- {
   "set_id": "sv4pt5",
   "name": "Paldean Fates",
   "series": "Scarlet & Violet",
@@ -42,6 +28,34 @@
   "etb_price": 110.0
  },
  {
+  "set_id": "sv6pt5",
+  "name": "Shrouded Fable",
+  "series": "Scarlet & Violet",
+  "release_date": "2024-08-02",
+  "printed_total": 64,
+  "total": 99,
+  "logo": "https://images.pokemontcg.io/sv6pt5/logo.png",
+  "symbol": "https://images.pokemontcg.io/sv6pt5/symbol.png",
+  "pack_price": 10.0,
+  "retail_pack_price": 4.49,
+  "packs_per_etb": 9,
+  "etb_price": 110.0
+ },
+ {
+  "set_id": "sv7",
+  "name": "Stellar Crown",
+  "series": "Scarlet & Violet",
+  "release_date": "2024-09-13",
+  "printed_total": 142,
+  "total": 175,
+  "logo": "https://images.pokemontcg.io/sv7/logo.png",
+  "symbol": "https://images.pokemontcg.io/sv7/symbol.png",
+  "pack_price": 6.0,
+  "retail_pack_price": 4.49,
+  "packs_per_etb": 9,
+  "etb_price": 130.0
+ },
+ {
   "set_id": "sv5",
   "name": "Temporal Forces",
   "series": "Scarlet & Violet",
@@ -54,6 +68,20 @@
   "retail_pack_price": 4.49,
   "packs_per_etb": 9,
   "etb_price": 130.0
+ },
+ {
+  "set_id": "sv9",
+  "name": "Journey Together",
+  "series": "Scarlet & Violet",
+  "release_date": "2025-03-28",
+  "printed_total": 159,
+  "total": 190,
+  "logo": "https://images.pokemontcg.io/sv9/logo.png",
+  "symbol": "https://images.pokemontcg.io/sv9/symbol.png",
+  "pack_price": 6.81,
+  "retail_pack_price": 4.49,
+  "packs_per_etb": 9,
+  "etb_price": 131.08
  },
  {
   "set_id": "sv10",
@@ -84,20 +112,6 @@
   "etb_price": 172.27
  },
  {
-  "set_id": "me1",
-  "name": "Mega Evolution",
-  "series": "Mega Evolution",
-  "release_date": "2025-09-26",
-  "printed_total": 132,
-  "total": 188,
-  "logo": "https://images.pokemontcg.io/me1/logo.png",
-  "symbol": "https://images.pokemontcg.io/me1/symbol.png",
-  "pack_price": 7.5,
-  "retail_pack_price": 4.99,
-  "packs_per_etb": 9,
-  "etb_price": 120.19
- },
- {
   "set_id": "me2pt5",
   "name": "Ascended Heroes",
   "series": "Mega Evolution",
@@ -110,20 +124,6 @@
   "retail_pack_price": 4.99,
   "packs_per_etb": 9,
   "etb_price": 181.75
- },
- {
-  "set_id": "me3",
-  "name": "Perfect Order",
-  "series": "Mega Evolution",
-  "release_date": "2026-03-27",
-  "printed_total": 88,
-  "total": 124,
-  "logo": "https://images.scrydex.com/pokemon/me3-logo/logo",
-  "symbol": "https://images.scrydex.com/pokemon/me3-symbol/symbol",
-  "pack_price": 6.0,
-  "retail_pack_price": 4.99,
-  "packs_per_etb": 9,
-  "etb_price": 90.0
  },
  {
   "set_id": "me4",
@@ -140,6 +140,48 @@
   "etb_price": 92.0
  },
  {
+  "set_id": "sv8pt5",
+  "name": "Prismatic Evolutions",
+  "series": "Scarlet & Violet",
+  "release_date": "2025-01-17",
+  "printed_total": 131,
+  "total": 180,
+  "logo": "https://images.pokemontcg.io/sv8pt5/logo.png",
+  "symbol": "https://images.pokemontcg.io/sv8pt5/symbol.png",
+  "pack_price": 18.0,
+  "retail_pack_price": 4.99,
+  "packs_per_etb": 9,
+  "etb_price": 155.0
+ },
+ {
+  "set_id": "me1",
+  "name": "Mega Evolution",
+  "series": "Mega Evolution",
+  "release_date": "2025-09-26",
+  "printed_total": 132,
+  "total": 188,
+  "logo": "https://images.pokemontcg.io/me1/logo.png",
+  "symbol": "https://images.pokemontcg.io/me1/symbol.png",
+  "pack_price": 7.5,
+  "retail_pack_price": 4.99,
+  "packs_per_etb": 9,
+  "etb_price": 120.19
+ },
+ {
+  "set_id": "me3",
+  "name": "Perfect Order",
+  "series": "Mega Evolution",
+  "release_date": "2026-03-27",
+  "printed_total": 88,
+  "total": 124,
+  "logo": "https://images.scrydex.com/pokemon/me3-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/me3-symbol/symbol",
+  "pack_price": 6.0,
+  "retail_pack_price": 4.99,
+  "packs_per_etb": 9,
+  "etb_price": 90.0
+ },
+ {
   "set_id": "sv8",
   "name": "Surging Sparks",
   "series": "Scarlet & Violet",
@@ -154,20 +196,6 @@
   "etb_price": 120.0
  },
  {
-  "set_id": "sv6pt5",
-  "name": "Shrouded Fable",
-  "series": "Scarlet & Violet",
-  "release_date": "2024-08-02",
-  "printed_total": 64,
-  "total": 99,
-  "logo": "https://images.pokemontcg.io/sv6pt5/logo.png",
-  "symbol": "https://images.pokemontcg.io/sv6pt5/symbol.png",
-  "pack_price": 10.0,
-  "retail_pack_price": 4.49,
-  "packs_per_etb": 9,
-  "etb_price": 110.0
- },
- {
   "set_id": "sv6",
   "name": "Twilight Masquerade",
   "series": "Scarlet & Violet",
@@ -180,33 +208,5 @@
   "retail_pack_price": 4.49,
   "packs_per_etb": 9,
   "etb_price": 70.0
- },
- {
-  "set_id": "sv9",
-  "name": "Journey Together",
-  "series": "Scarlet & Violet",
-  "release_date": "2025-03-28",
-  "printed_total": 159,
-  "total": 190,
-  "logo": "https://images.pokemontcg.io/sv9/logo.png",
-  "symbol": "https://images.pokemontcg.io/sv9/symbol.png",
-  "pack_price": 6.81,
-  "retail_pack_price": 4.49,
-  "packs_per_etb": 9,
-  "etb_price": 131.08
- },
- {
-  "set_id": "sv7",
-  "name": "Stellar Crown",
-  "series": "Scarlet & Violet",
-  "release_date": "2024-09-13",
-  "printed_total": 142,
-  "total": 175,
-  "logo": "https://images.pokemontcg.io/sv7/logo.png",
-  "symbol": "https://images.pokemontcg.io/sv7/symbol.png",
-  "pack_price": 6.0,
-  "retail_pack_price": 4.49,
-  "packs_per_etb": 9,
-  "etb_price": 130.0
  }
 ]
