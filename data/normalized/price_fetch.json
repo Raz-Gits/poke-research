@@ -1,24 +1,24 @@
 {
  "prices_as_of": "2026-12-06T21:35:16+00:00",
- "last_attempt_at": "2026-12-10T04:47:39+00:00",
+ "last_attempt_at": "2026-12-11T06:52:53+00:00",
  "last_attempt_ok": false,
  "sets_live": [
-  "me2pt5",
-  "me4",
-  "sv10",
+  "me1",
+  "me3",
   "sv3pt5",
   "sv4pt5",
-  "sv5",
+  "sv6",
   "sv6pt5",
   "sv7",
+  "sv8",
   "sv9",
   "zsv10pt5"
  ],
  "sets_not_live": [
-  "me1",
-  "me3",
-  "sv6",
-  "sv8",
+  "me2pt5",
+  "me4",
+  "sv10",
+  "sv5",
   "sv8pt5"
  ]
 }
