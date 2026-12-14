@@ -288,13 +288,13 @@
     "retail_pack_price": 4.99,
     "packs_per_etb": 9,
     "etb_price": 90.0,
-    "ev_per_pack": 1.841898402323232,
-    "pack_signal_pct": -0.693016932946128,
-    "ev_per_etb": 16.577085620909088,
-    "etb_signal_pct": -0.8158101597676768,
-    "signal_pct": -0.8158101597676768,
-    "avg_loss_per_pack": 4.158101597676768,
-    "raw_value_per_pack": 1.841898402323232
+    "ev_per_pack": 1.8105159542424243,
+    "pack_signal_pct": -0.698247340959596,
+    "ev_per_etb": 16.29464358818182,
+    "etb_signal_pct": -0.8189484045757575,
+    "signal_pct": -0.8189484045757575,
+    "avg_loss_per_pack": 4.189484045757576,
+    "raw_value_per_pack": 1.8105159542424243
   },
   {
     "set_id": "me4",
@@ -309,13 +309,13 @@
     "retail_pack_price": 4.99,
     "packs_per_etb": 9,
     "etb_price": 92.0,
-    "ev_per_pack": 1.6565623051417002,
-    "pack_signal_pct": -0.7239062824763832,
-    "ev_per_etb": 14.909060746275301,
-    "etb_signal_pct": -0.837944991888312,
-    "signal_pct": -0.837944991888312,
-    "avg_loss_per_pack": 4.3434376948583,
-    "raw_value_per_pack": 1.6565623051417002
+    "ev_per_pack": 1.6397151084143047,
+    "pack_signal_pct": -0.7267141485976158,
+    "ev_per_etb": 14.757435975728741,
+    "etb_signal_pct": -0.8395930872203398,
+    "signal_pct": -0.8395930872203398,
+    "avg_loss_per_pack": 4.360284891585695,
+    "raw_value_per_pack": 1.6397151084143047
   },
   {
     "set_id": "sv9",
