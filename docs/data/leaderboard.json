@@ -10,17 +10,17 @@
       "image_small": "https://images.pokemontcg.io/sv3pt5/200.png",
       "image_large": "https://images.pokemontcg.io/sv3pt5/200_hires.png",
       "market_price": 112.6,
-      "expected_price": 178.538,
-      "raw_diff": 65.94,
-      "residual_pct": -0.369322,
+      "expected_price": 178.739,
+      "raw_diff": 66.14,
+      "residual_pct": -0.370031,
       "iq_score": 85.57,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 18.2609,
+        "demand_pressure": 13.7615,
         "supply_saturation": 0.9757,
         "active_listings": 94,
-        "sold_7d": 21.0,
-        "new_7d": 31.0,
+        "sold_7d": 15.0,
+        "new_7d": 21.0,
         "status": "ok",
         "basis": {
           "days": 176,
@@ -38,15 +38,15 @@
         "n": 176
       },
       "signal": {
-        "label": "Demand building",
-        "tone": "warm",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 18%",
+        "label": "Quiet \u2014 no recent divergence",
+        "tone": "neutral",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 14%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
-          "market_state": "tightening",
+          "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 18.2609,
+          "demand_pressure": 13.7615,
           "supply_saturation": 0.9757
         }
       },
@@ -63,17 +63,17 @@
       "image_small": "https://images.scrydex.com/pokemon/me2pt5-295/small",
       "image_large": "https://images.scrydex.com/pokemon/me2pt5-295/large",
       "market_price": 116.23,
-      "expected_price": 180.4329,
-      "raw_diff": 64.2,
-      "residual_pct": -0.355827,
+      "expected_price": 179.8675,
+      "raw_diff": 63.64,
+      "residual_pct": -0.353802,
       "iq_score": 85.83,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 22.9885,
+        "demand_pressure": 19.2771,
         "supply_saturation": 0.7996,
         "active_listings": 67,
-        "sold_7d": 20.0,
-        "new_7d": 22.0,
+        "sold_7d": 16.0,
+        "new_7d": 16.0,
         "status": "ok",
         "basis": {
           "days": 167,
@@ -93,13 +93,13 @@
       "signal": {
         "label": "Demand building",
         "tone": "warm",
-        "detail": "price -1.9% (7d) \u00b7 sell-through 23% \u00b7 supply \u00d70.80",
+        "detail": "price -1.9% (7d) \u00b7 sell-through 19% \u00b7 supply \u00d70.80",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "tightening",
           "price_pct": -1.9,
-          "demand_pressure": 22.9885,
+          "demand_pressure": 19.2771,
           "supply_saturation": 0.7996
         }
       },
@@ -115,18 +115,18 @@
       "number": "122",
       "image_small": "https://images.scrydex.com/pokemon/me4-122/small",
       "image_large": "https://images.scrydex.com/pokemon/me4-122/large",
-      "market_price": 107.49,
-      "expected_price": 169.425,
-      "raw_diff": 61.94,
-      "residual_pct": -0.36556,
+      "market_price": 105.79,
+      "expected_price": 168.8327,
+      "raw_diff": 63.04,
+      "residual_pct": -0.373403,
       "iq_score": 84.73,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 16.1017,
+        "demand_pressure": 8.3333,
         "supply_saturation": 0.9432,
         "active_listings": 99,
-        "sold_7d": 19.0,
-        "new_7d": 31.0,
+        "sold_7d": 9.0,
+        "new_7d": 16.0,
         "status": "ok",
         "basis": {
           "days": 169,
@@ -137,22 +137,22 @@
         }
       },
       "price_move": {
-        "pct": 3.72,
+        "pct": 2.08,
         "days": 7,
         "from_price": 103.63,
-        "to_price": 107.49,
+        "to_price": 105.79,
         "n": 168
       },
       "signal": {
-        "label": "Heating up",
-        "tone": "hot",
-        "detail": "price +3.7% (7d) \u00b7 sell-through 16% \u00b7 supply \u00d70.94",
+        "label": "Demand building",
+        "tone": "warm",
+        "detail": "price +2.1% (7d) \u00b7 sell-through 8% \u00b7 supply \u00d70.94",
         "confidence": "full",
         "basis": {
-          "price_state": "up",
+          "price_state": "flat",
           "market_state": "tightening",
-          "price_pct": 3.72,
-          "demand_pressure": 16.1017,
+          "price_pct": 2.08,
+          "demand_pressure": 8.3333,
           "supply_saturation": 0.9432
         }
       },
@@ -168,18 +168,18 @@
       "number": "116",
       "image_small": "https://images.scrydex.com/pokemon/me4-116/small",
       "image_large": "https://images.scrydex.com/pokemon/me4-116/large",
-      "market_price": 122.05,
-      "expected_price": 175.4208,
-      "raw_diff": 53.37,
-      "residual_pct": -0.304244,
+      "market_price": 120.12,
+      "expected_price": 175.0562,
+      "raw_diff": 54.94,
+      "residual_pct": -0.31382,
       "iq_score": 80.22,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 18.5185,
+        "demand_pressure": 11.2903,
         "supply_saturation": 0.9543,
         "active_listings": 110,
-        "sold_7d": 25.0,
-        "new_7d": 50.0,
+        "sold_7d": 14.0,
+        "new_7d": 31.0,
         "status": "ok",
         "basis": {
           "days": 169,
@@ -190,22 +190,22 @@
         }
       },
       "price_move": {
-        "pct": -3.23,
+        "pct": -4.76,
         "days": 7,
         "from_price": 126.13,
-        "to_price": 122.05,
+        "to_price": 120.12,
         "n": 168
       },
       "signal": {
         "label": "Opportunity \u2014 dipping with firm demand",
         "tone": "opportunity",
-        "detail": "price -3.2% (7d) \u00b7 sell-through 19% \u00b7 supply \u00d70.95",
+        "detail": "price -4.8% (7d) \u00b7 sell-through 11% \u00b7 supply \u00d70.95",
         "confidence": "full",
         "basis": {
           "price_state": "down",
           "market_state": "tightening",
-          "price_pct": -3.23,
-          "demand_pressure": 18.5185,
+          "price_pct": -4.76,
+          "demand_pressure": 11.2903,
           "supply_saturation": 0.9543
         }
       },
@@ -222,17 +222,17 @@
       "image_small": "https://images.scrydex.com/pokemon/me2pt5-277/small",
       "image_large": "https://images.scrydex.com/pokemon/me2pt5-277/large",
       "market_price": 194.92,
-      "expected_price": 246.5409,
-      "raw_diff": 51.62,
-      "residual_pct": -0.209381,
+      "expected_price": 246.1126,
+      "raw_diff": 51.19,
+      "residual_pct": -0.208005,
       "iq_score": 83.47,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 10.0,
+        "demand_pressure": 3.8835,
         "supply_saturation": 1.0754,
         "active_listings": 99,
-        "sold_7d": 11.0,
-        "new_7d": 32.0,
+        "sold_7d": 4.0,
+        "new_7d": 20.0,
         "status": "ok",
         "basis": {
           "days": 167,
@@ -252,13 +252,13 @@
       "signal": {
         "label": "Supply building",
         "tone": "cool",
-        "detail": "price +0.4% (7d) \u00b7 sell-through 10% \u00b7 supply \u00d71.08",
+        "detail": "price +0.4% (7d) \u00b7 sell-through 4% \u00b7 supply \u00d71.08",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "loosening",
           "price_pct": 0.41,
-          "demand_pressure": 10.0,
+          "demand_pressure": 3.8835,
           "supply_saturation": 1.0754
         }
       },
@@ -275,17 +275,17 @@
       "image_small": "https://images.pokemontcg.io/sv8pt5/167.png",
       "image_large": "https://images.pokemontcg.io/sv8pt5/167_hires.png",
       "market_price": 166.44,
-      "expected_price": 206.4232,
-      "raw_diff": 39.98,
-      "residual_pct": -0.193695,
+      "expected_price": 206.3244,
+      "raw_diff": 39.88,
+      "residual_pct": -0.193309,
       "iq_score": 83.68,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 9.4017,
+        "demand_pressure": 7.8261,
         "supply_saturation": 0.9868,
         "active_listings": 106,
-        "sold_7d": 11.0,
-        "new_7d": 16.0,
+        "sold_7d": 9.0,
+        "new_7d": 13.0,
         "status": "ok",
         "basis": {
           "days": 176,
@@ -305,13 +305,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 9%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 8%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 9.4017,
+          "demand_pressure": 7.8261,
           "supply_saturation": 0.9868
         }
       },
@@ -328,17 +328,17 @@
       "image_small": "https://images.scrydex.com/pokemon/me2pt5-294/small",
       "image_large": "https://images.scrydex.com/pokemon/me2pt5-294/large",
       "market_price": 198.23,
-      "expected_price": 238.1144,
-      "raw_diff": 39.88,
-      "residual_pct": -0.167501,
+      "expected_price": 237.363,
+      "raw_diff": 39.13,
+      "residual_pct": -0.164866,
       "iq_score": 87.95,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 18.75,
+        "demand_pressure": 17.4603,
         "supply_saturation": 0.822,
         "active_listings": 52,
-        "sold_7d": 12.0,
-        "new_7d": 28.0,
+        "sold_7d": 11.0,
+        "new_7d": 26.0,
         "status": "ok",
         "basis": {
           "days": 167,
@@ -358,13 +358,13 @@
       "signal": {
         "label": "Demand building",
         "tone": "warm",
-        "detail": "price -1.8% (7d) \u00b7 sell-through 19% \u00b7 supply \u00d70.82",
+        "detail": "price -1.8% (7d) \u00b7 sell-through 17% \u00b7 supply \u00d70.82",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "tightening",
           "price_pct": -1.84,
-          "demand_pressure": 18.75,
+          "demand_pressure": 17.4603,
           "supply_saturation": 0.822
         }
       },
@@ -381,17 +381,17 @@
       "image_small": "https://images.pokemontcg.io/zsv10pt5/168.png",
       "image_large": "https://images.pokemontcg.io/zsv10pt5/168_hires.png",
       "market_price": 19.98,
-      "expected_price": 53.951,
-      "raw_diff": 33.97,
-      "residual_pct": -0.629664,
+      "expected_price": 53.8987,
+      "raw_diff": 33.92,
+      "residual_pct": -0.629305,
       "iq_score": 72.83,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 3.8168,
+        "demand_pressure": 2.3256,
         "supply_saturation": 0.9801,
         "active_listings": 126,
-        "sold_7d": 5.0,
-        "new_7d": 7.0,
+        "sold_7d": 3.0,
+        "new_7d": 4.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -411,13 +411,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 4%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 2%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 3.8168,
+          "demand_pressure": 2.3256,
           "supply_saturation": 0.9801
         }
       },
@@ -434,17 +434,17 @@
       "image_small": "https://images.pokemontcg.io/sv6/212.png",
       "image_large": "https://images.pokemontcg.io/sv6/212_hires.png",
       "market_price": 10.65,
-      "expected_price": 40.1708,
-      "raw_diff": 29.52,
-      "residual_pct": -0.734882,
+      "expected_price": 40.1884,
+      "raw_diff": 29.54,
+      "residual_pct": -0.734998,
       "iq_score": 72.53,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 3.4884,
+        "demand_pressure": 2.3529,
         "supply_saturation": 1.014,
         "active_listings": 166,
-        "sold_7d": 6.0,
-        "new_7d": 9.0,
+        "sold_7d": 4.0,
+        "new_7d": 5.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -464,13 +464,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 3%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 2%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 3.4884,
+          "demand_pressure": 2.3529,
           "supply_saturation": 1.014
         }
       },
@@ -487,17 +487,17 @@
       "image_small": "https://images.pokemontcg.io/sv6/215.png",
       "image_large": "https://images.pokemontcg.io/sv6/215_hires.png",
       "market_price": 11.17,
-      "expected_price": 40.1708,
-      "raw_diff": 29.0,
-      "residual_pct": -0.721937,
+      "expected_price": 40.1884,
+      "raw_diff": 29.02,
+      "residual_pct": -0.722059,
       "iq_score": 72.53,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 4.1667,
+        "demand_pressure": 1.8293,
         "supply_saturation": 1.0023,
         "active_listings": 161,
-        "sold_7d": 7.0,
-        "new_7d": 14.0,
+        "sold_7d": 3.0,
+        "new_7d": 7.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -517,13 +517,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 4%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 2%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 4.1667,
+          "demand_pressure": 1.8293,
           "supply_saturation": 1.0023
         }
       },
@@ -540,17 +540,17 @@
       "image_small": "https://images.pokemontcg.io/sv3pt5/207.png",
       "image_large": "https://images.pokemontcg.io/sv3pt5/207_hires.png",
       "market_price": 4.0,
-      "expected_price": 32.2558,
-      "raw_diff": 28.26,
-      "residual_pct": -0.875991,
+      "expected_price": 32.3761,
+      "raw_diff": 28.38,
+      "residual_pct": -0.876452,
       "iq_score": 64.19,
       "cluster": "Energy \u00b7 Hyper Rare",
       "dynamics": {
-        "demand_pressure": 7.7348,
+        "demand_pressure": 6.1798,
         "supply_saturation": 1.0132,
         "active_listings": 167,
-        "sold_7d": 14.0,
-        "new_7d": 11.0,
+        "sold_7d": 11.0,
+        "new_7d": 6.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -570,13 +570,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 8%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 6%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 7.7348,
+          "demand_pressure": 6.1798,
           "supply_saturation": 1.0132
         }
       },
@@ -593,17 +593,17 @@
       "image_small": "https://images.pokemontcg.io/sv8/241.png",
       "image_large": "https://images.pokemontcg.io/sv8/241_hires.png",
       "market_price": 12.83,
-      "expected_price": 38.8969,
-      "raw_diff": 26.07,
-      "residual_pct": -0.670154,
+      "expected_price": 38.8925,
+      "raw_diff": 26.06,
+      "residual_pct": -0.670117,
       "iq_score": 71.42,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 4.6784,
+        "demand_pressure": 3.5503,
         "supply_saturation": 0.9866,
         "active_listings": 163,
-        "sold_7d": 8.0,
-        "new_7d": 9.0,
+        "sold_7d": 6.0,
+        "new_7d": 5.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -623,13 +623,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 5%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 4%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 4.6784,
+          "demand_pressure": 3.5503,
           "supply_saturation": 0.9866
         }
       },
@@ -646,17 +646,17 @@
       "image_small": "https://images.pokemontcg.io/sv6/213.png",
       "image_large": "https://images.pokemontcg.io/sv6/213_hires.png",
       "market_price": 14.78,
-      "expected_price": 40.1708,
-      "raw_diff": 25.39,
-      "residual_pct": -0.632071,
+      "expected_price": 40.1884,
+      "raw_diff": 25.41,
+      "residual_pct": -0.632232,
       "iq_score": 72.53,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 4.7337,
+        "demand_pressure": 3.012,
         "supply_saturation": 1.0015,
         "active_listings": 161,
-        "sold_7d": 8.0,
-        "new_7d": 8.0,
+        "sold_7d": 5.0,
+        "new_7d": 4.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -676,13 +676,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 5%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 3%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 4.7337,
+          "demand_pressure": 3.012,
           "supply_saturation": 1.0015
         }
       },
@@ -699,9 +699,9 @@
       "image_small": "https://images.pokemontcg.io/sv6pt5/91.png",
       "image_large": "https://images.pokemontcg.io/sv6pt5/91_hires.png",
       "market_price": 16.25,
-      "expected_price": 41.5846,
-      "raw_diff": 25.33,
-      "residual_pct": -0.60923,
+      "expected_price": 41.5931,
+      "raw_diff": 25.34,
+      "residual_pct": -0.60931,
       "iq_score": 71.81,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
@@ -752,17 +752,17 @@
       "image_small": "https://images.pokemontcg.io/sv8pt5/160.png",
       "image_large": "https://images.pokemontcg.io/sv8pt5/160_hires.png",
       "market_price": 13.56,
-      "expected_price": 38.8874,
-      "raw_diff": 25.33,
-      "residual_pct": -0.651301,
+      "expected_price": 38.874,
+      "raw_diff": 25.31,
+      "residual_pct": -0.651181,
       "iq_score": 70.93,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 4.1379,
+        "demand_pressure": 2.7972,
         "supply_saturation": 0.9904,
         "active_listings": 139,
-        "sold_7d": 6.0,
-        "new_7d": 12.0,
+        "sold_7d": 4.0,
+        "new_7d": 8.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -782,13 +782,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 4%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 3%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 4.1379,
+          "demand_pressure": 2.7972,
           "supply_saturation": 0.9904
         }
       },
@@ -805,17 +805,17 @@
       "image_small": "https://images.pokemontcg.io/sv6/226.png",
       "image_large": "https://images.pokemontcg.io/sv6/226_hires.png",
       "market_price": 4.4,
-      "expected_price": 28.895,
-      "raw_diff": 24.49,
-      "residual_pct": -0.847724,
+      "expected_price": 28.9497,
+      "raw_diff": 24.55,
+      "residual_pct": -0.848012,
       "iq_score": 62.58,
       "cluster": "Energy \u00b7 Hyper Rare",
       "dynamics": {
-        "demand_pressure": 1.6667,
+        "demand_pressure": 1.1173,
         "supply_saturation": 1.0133,
         "active_listings": 177,
-        "sold_7d": 3.0,
-        "new_7d": 18.0,
+        "sold_7d": 2.0,
+        "new_7d": 16.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -835,13 +835,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 2%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 1%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 1.6667,
+          "demand_pressure": 1.1173,
           "supply_saturation": 1.0133
         }
       },
@@ -858,17 +858,17 @@
       "image_small": "https://images.pokemontcg.io/sv9/190.png",
       "image_large": "https://images.pokemontcg.io/sv9/190_hires.png",
       "market_price": 3.55,
-      "expected_price": 27.8704,
-      "raw_diff": 24.32,
-      "residual_pct": -0.872625,
+      "expected_price": 27.8639,
+      "raw_diff": 24.31,
+      "residual_pct": -0.872595,
       "iq_score": 64.7,
       "cluster": "Energy \u00b7 Hyper Rare",
       "dynamics": {
-        "demand_pressure": 4.3478,
+        "demand_pressure": 2.2222,
         "supply_saturation": 0.9973,
         "active_listings": 176,
-        "sold_7d": 8.0,
-        "new_7d": 14.0,
+        "sold_7d": 4.0,
+        "new_7d": 8.0,
         "status": "ok",
         "basis": {
           "days": 174,
@@ -888,13 +888,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 4%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 2%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 4.3478,
+          "demand_pressure": 2.2222,
           "supply_saturation": 0.9973
         }
       },
@@ -911,17 +911,17 @@
       "image_small": "https://images.pokemontcg.io/sv8pt5/145.png",
       "image_large": "https://images.pokemontcg.io/sv8pt5/145_hires.png",
       "market_price": 16.16,
-      "expected_price": 40.2659,
-      "raw_diff": 24.11,
-      "residual_pct": -0.598668,
+      "expected_price": 40.2519,
+      "raw_diff": 24.09,
+      "residual_pct": -0.598528,
       "iq_score": 71.2,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 1.8987,
+        "demand_pressure": 1.2739,
         "supply_saturation": 0.9822,
         "active_listings": 155,
-        "sold_7d": 3.0,
-        "new_7d": 5.0,
+        "sold_7d": 2.0,
+        "new_7d": 4.0,
         "status": "ok",
         "basis": {
           "days": 176,
@@ -941,67 +941,14 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 2%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 1%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 1.8987,
+          "demand_pressure": 1.2739,
           "supply_saturation": 0.9822
-        }
-      },
-      "edge": true,
-      "edge_reason": null
-    },
-    {
-      "id": "sv3pt5-179",
-      "name": "Mr. Mime",
-      "set_name": "151",
-      "set_id": "sv3pt5",
-      "rarity": "Illustration Rare",
-      "number": "179",
-      "image_small": "https://images.pokemontcg.io/sv3pt5/179.png",
-      "image_large": "https://images.pokemontcg.io/sv3pt5/179_hires.png",
-      "market_price": 13.01,
-      "expected_price": 36.3737,
-      "raw_diff": 23.36,
-      "residual_pct": -0.642324,
-      "iq_score": 80.46,
-      "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
-      "dynamics": {
-        "demand_pressure": 20.5674,
-        "supply_saturation": 1.0443,
-        "active_listings": 112,
-        "sold_7d": 29.0,
-        "new_7d": 54.0,
-        "status": "ok",
-        "basis": {
-          "days": 176,
-          "short_window": 7,
-          "long_window": 30,
-          "short_active_avg": 105.8571,
-          "long_active_avg": 101.3667
-        }
-      },
-      "price_move": {
-        "pct": 0.0,
-        "days": 7,
-        "from_price": 13.01,
-        "to_price": 13.01,
-        "n": 176
-      },
-      "signal": {
-        "label": "Quiet \u2014 no recent divergence",
-        "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 21% \u00b7 supply \u00d71.04",
-        "confidence": "full",
-        "basis": {
-          "price_state": "flat",
-          "market_state": "steady",
-          "price_pct": 0.0,
-          "demand_pressure": 20.5674,
-          "supply_saturation": 1.0443
         }
       },
       "edge": true,
@@ -1017,17 +964,17 @@
       "image_small": "https://images.pokemontcg.io/sv8/252.png",
       "image_large": "https://images.pokemontcg.io/sv8/252_hires.png",
       "market_price": 3.46,
-      "expected_price": 26.7934,
-      "raw_diff": 23.33,
-      "residual_pct": -0.870864,
+      "expected_price": 26.8106,
+      "raw_diff": 23.35,
+      "residual_pct": -0.870947,
       "iq_score": 61.47,
       "cluster": "Energy \u00b7 Hyper Rare",
       "dynamics": {
-        "demand_pressure": 6.4516,
+        "demand_pressure": 3.8674,
         "supply_saturation": 0.9708,
         "active_listings": 174,
-        "sold_7d": 12.0,
-        "new_7d": 16.0,
+        "sold_7d": 7.0,
+        "new_7d": 8.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -1047,14 +994,67 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 6%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 4%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 6.4516,
+          "demand_pressure": 3.8674,
           "supply_saturation": 0.9708
+        }
+      },
+      "edge": true,
+      "edge_reason": null
+    },
+    {
+      "id": "sv3pt5-179",
+      "name": "Mr. Mime",
+      "set_name": "151",
+      "set_id": "sv3pt5",
+      "rarity": "Illustration Rare",
+      "number": "179",
+      "image_small": "https://images.pokemontcg.io/sv3pt5/179.png",
+      "image_large": "https://images.pokemontcg.io/sv3pt5/179_hires.png",
+      "market_price": 13.01,
+      "expected_price": 36.3523,
+      "raw_diff": 23.34,
+      "residual_pct": -0.642113,
+      "iq_score": 80.46,
+      "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
+      "dynamics": {
+        "demand_pressure": 17.037,
+        "supply_saturation": 1.0443,
+        "active_listings": 112,
+        "sold_7d": 23.0,
+        "new_7d": 44.0,
+        "status": "ok",
+        "basis": {
+          "days": 176,
+          "short_window": 7,
+          "long_window": 30,
+          "short_active_avg": 105.8571,
+          "long_active_avg": 101.3667
+        }
+      },
+      "price_move": {
+        "pct": 0.0,
+        "days": 7,
+        "from_price": 13.01,
+        "to_price": 13.01,
+        "n": 176
+      },
+      "signal": {
+        "label": "Quiet \u2014 no recent divergence",
+        "tone": "neutral",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 17% \u00b7 supply \u00d71.04",
+        "confidence": "full",
+        "basis": {
+          "price_state": "flat",
+          "market_state": "steady",
+          "price_pct": 0.0,
+          "demand_pressure": 17.037,
+          "supply_saturation": 1.0443
         }
       },
       "edge": true,
@@ -1070,17 +1070,17 @@
       "image_small": "https://images.pokemontcg.io/sv8pt5/148.png",
       "image_large": "https://images.pokemontcg.io/sv8pt5/148_hires.png",
       "market_price": 16.49,
-      "expected_price": 38.8874,
-      "raw_diff": 22.4,
-      "residual_pct": -0.575955,
+      "expected_price": 38.874,
+      "raw_diff": 22.38,
+      "residual_pct": -0.575809,
       "iq_score": 70.93,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 2.6316,
+        "demand_pressure": 1.3333,
         "supply_saturation": 0.9755,
         "active_listings": 148,
-        "sold_7d": 4.0,
-        "new_7d": 16.0,
+        "sold_7d": 2.0,
+        "new_7d": 13.0,
         "status": "ok",
         "basis": {
           "days": 176,
@@ -1100,13 +1100,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 3%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 1%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 2.6316,
+          "demand_pressure": 1.3333,
           "supply_saturation": 0.9755
         }
       },
@@ -1123,17 +1123,17 @@
       "image_small": "https://images.pokemontcg.io/sv9/182.png",
       "image_large": "https://images.pokemontcg.io/sv9/182_hires.png",
       "market_price": 14.58,
-      "expected_price": 36.9408,
-      "raw_diff": 22.36,
-      "residual_pct": -0.605315,
+      "expected_price": 36.9198,
+      "raw_diff": 22.34,
+      "residual_pct": -0.60509,
       "iq_score": 70.45,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 15.9509,
+        "demand_pressure": 11.039,
         "supply_saturation": 0.993,
         "active_listings": 137,
-        "sold_7d": 26.0,
-        "new_7d": 39.0,
+        "sold_7d": 17.0,
+        "new_7d": 24.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -1151,15 +1151,15 @@
         "n": 175
       },
       "signal": {
-        "label": "Demand building",
-        "tone": "warm",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 16%",
+        "label": "Quiet \u2014 no recent divergence",
+        "tone": "neutral",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 11%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
-          "market_state": "tightening",
+          "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 15.9509,
+          "demand_pressure": 11.039,
           "supply_saturation": 0.993
         }
       },
@@ -1176,17 +1176,17 @@
       "image_small": "https://images.pokemontcg.io/sv5/207.png",
       "image_large": "https://images.pokemontcg.io/sv5/207_hires.png",
       "market_price": 18.99,
-      "expected_price": 40.7056,
-      "raw_diff": 21.72,
-      "residual_pct": -0.533479,
+      "expected_price": 40.7318,
+      "raw_diff": 21.74,
+      "residual_pct": -0.53378,
       "iq_score": 72.95,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 2.8777,
+        "demand_pressure": 2.1739,
         "supply_saturation": 0.9865,
         "active_listings": 135,
-        "sold_7d": 4.0,
-        "new_7d": 7.0,
+        "sold_7d": 3.0,
+        "new_7d": 6.0,
         "status": "ok",
         "basis": {
           "days": 176,
@@ -1206,13 +1206,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 3%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 2%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 2.8777,
+          "demand_pressure": 2.1739,
           "supply_saturation": 0.9865
         }
       },
@@ -1229,17 +1229,17 @@
       "image_small": "https://images.pokemontcg.io/sv8pt5/152.png",
       "image_large": "https://images.pokemontcg.io/sv8pt5/152_hires.png",
       "market_price": 17.51,
-      "expected_price": 38.8874,
-      "raw_diff": 21.38,
-      "residual_pct": -0.549725,
+      "expected_price": 38.874,
+      "raw_diff": 21.36,
+      "residual_pct": -0.549571,
       "iq_score": 70.93,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 5.9211,
+        "demand_pressure": 4.6667,
         "supply_saturation": 1.0135,
         "active_listings": 143,
-        "sold_7d": 9.0,
-        "new_7d": 6.0,
+        "sold_7d": 7.0,
+        "new_7d": 3.0,
         "status": "ok",
         "basis": {
           "days": 176,
@@ -1259,13 +1259,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 6%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 5%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 5.9211,
+          "demand_pressure": 4.6667,
           "supply_saturation": 1.0135
         }
       },
@@ -1282,17 +1282,17 @@
       "image_small": "https://images.scrydex.com/pokemon/me2pt5-281/small",
       "image_large": "https://images.scrydex.com/pokemon/me2pt5-281/large",
       "market_price": 175.41,
-      "expected_price": 196.0469,
-      "raw_diff": 20.64,
-      "residual_pct": -0.105265,
+      "expected_price": 195.7099,
+      "raw_diff": 20.3,
+      "residual_pct": -0.103725,
       "iq_score": 81.72,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 9.375,
+        "demand_pressure": 7.4468,
         "supply_saturation": 0.9175,
         "active_listings": 87,
-        "sold_7d": 9.0,
-        "new_7d": 11.0,
+        "sold_7d": 7.0,
+        "new_7d": 8.0,
         "status": "ok",
         "basis": {
           "days": 167,
@@ -1312,13 +1312,13 @@
       "signal": {
         "label": "Demand building",
         "tone": "warm",
-        "detail": "price -1.2% (7d) \u00b7 sell-through 9% \u00b7 supply \u00d70.92",
+        "detail": "price -1.2% (7d) \u00b7 sell-through 7% \u00b7 supply \u00d70.92",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "tightening",
           "price_pct": -1.16,
-          "demand_pressure": 9.375,
+          "demand_pressure": 7.4468,
           "supply_saturation": 0.9175
         }
       },
@@ -1335,17 +1335,17 @@
       "image_small": "https://images.pokemontcg.io/sv4pt5/224.png",
       "image_large": "https://images.pokemontcg.io/sv4pt5/224_hires.png",
       "market_price": 2.25,
-      "expected_price": 18.9714,
+      "expected_price": 18.9658,
       "raw_diff": 16.72,
-      "residual_pct": -0.881401,
+      "residual_pct": -0.881366,
       "iq_score": 65.36,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 7.5377,
+        "demand_pressure": 1.0753,
         "supply_saturation": 0.9807,
         "active_listings": 184,
-        "sold_7d": 15.0,
-        "new_7d": 26.0,
+        "sold_7d": 2.0,
+        "new_7d": 6.0,
         "status": "ok",
         "basis": {
           "days": 173,
@@ -1365,13 +1365,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 8%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 1%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 7.5377,
+          "demand_pressure": 1.0753,
           "supply_saturation": 0.9807
         }
       },
@@ -1388,17 +1388,17 @@
       "image_small": "https://images.pokemontcg.io/sv5/179.png",
       "image_large": "https://images.pokemontcg.io/sv5/179_hires.png",
       "market_price": 6.17,
-      "expected_price": 22.6221,
-      "raw_diff": 16.45,
-      "residual_pct": -0.727257,
+      "expected_price": 22.6082,
+      "raw_diff": 16.44,
+      "residual_pct": -0.72709,
       "iq_score": 74.56,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 1.2121,
+        "demand_pressure": 0.6098,
         "supply_saturation": 0.9855,
         "active_listings": 163,
-        "sold_7d": 2.0,
-        "new_7d": 8.0,
+        "sold_7d": 1.0,
+        "new_7d": 7.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -1424,7 +1424,7 @@
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 1.2121,
+          "demand_pressure": 0.6098,
           "supply_saturation": 0.9855
         }
       },
@@ -1441,17 +1441,17 @@
       "image_small": "https://images.pokemontcg.io/sv4pt5/234.png",
       "image_large": "https://images.pokemontcg.io/sv4pt5/234_hires.png",
       "market_price": 256.92,
-      "expected_price": 272.5465,
-      "raw_diff": 15.63,
-      "residual_pct": -0.057335,
+      "expected_price": 272.7306,
+      "raw_diff": 15.81,
+      "residual_pct": -0.057971,
       "iq_score": 87.86,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 6.8627,
+        "demand_pressure": 5.9406,
         "supply_saturation": 1.036,
         "active_listings": 95,
-        "sold_7d": 7.0,
-        "new_7d": 14.0,
+        "sold_7d": 6.0,
+        "new_7d": 12.0,
         "status": "ok",
         "basis": {
           "days": 176,
@@ -1471,13 +1471,13 @@
       "signal": {
         "label": "Supply building",
         "tone": "cool",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 7% \u00b7 supply \u00d71.04",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 6% \u00b7 supply \u00d71.04",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "loosening",
           "price_pct": 0.0,
-          "demand_pressure": 6.8627,
+          "demand_pressure": 5.9406,
           "supply_saturation": 1.036
         }
       },
@@ -1494,17 +1494,17 @@
       "image_small": "https://images.pokemontcg.io/sv4pt5/226.png",
       "image_large": "https://images.pokemontcg.io/sv4pt5/226_hires.png",
       "market_price": 2.62,
-      "expected_price": 17.8974,
-      "raw_diff": 15.28,
-      "residual_pct": -0.85361,
+      "expected_price": 17.8932,
+      "raw_diff": 15.27,
+      "residual_pct": -0.853575,
       "iq_score": 63.56,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 11.2676,
+        "demand_pressure": 3.5714,
         "supply_saturation": 1.0082,
         "active_listings": 189,
-        "sold_7d": 24.0,
-        "new_7d": 46.0,
+        "sold_7d": 7.0,
+        "new_7d": 20.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -1524,13 +1524,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 11%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 4%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 11.2676,
+          "demand_pressure": 3.5714,
           "supply_saturation": 1.0082
         }
       },
@@ -1547,17 +1547,17 @@
       "image_small": "https://images.pokemontcg.io/sv8/244.png",
       "image_large": "https://images.pokemontcg.io/sv8/244_hires.png",
       "market_price": 6.87,
-      "expected_price": 21.4034,
-      "raw_diff": 14.53,
-      "residual_pct": -0.679022,
+      "expected_price": 21.4054,
+      "raw_diff": 14.54,
+      "residual_pct": -0.679053,
       "iq_score": 69.97,
       "cluster": "Trainer \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 4.4693,
+        "demand_pressure": 2.8409,
         "supply_saturation": 1.0087,
         "active_listings": 171,
-        "sold_7d": 8.0,
-        "new_7d": 12.0,
+        "sold_7d": 5.0,
+        "new_7d": 7.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -1577,13 +1577,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 4%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 3%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 4.4693,
+          "demand_pressure": 2.8409,
           "supply_saturation": 1.0087
         }
       },
@@ -1600,17 +1600,17 @@
       "image_small": "https://images.pokemontcg.io/sv3pt5/178.png",
       "image_large": "https://images.pokemontcg.io/sv3pt5/178_hires.png",
       "market_price": 13.49,
-      "expected_price": 27.4626,
-      "raw_diff": 13.97,
-      "residual_pct": -0.508786,
+      "expected_price": 27.4538,
+      "raw_diff": 13.96,
+      "residual_pct": -0.508629,
       "iq_score": 71.73,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 16.875,
+        "demand_pressure": 7.6389,
         "supply_saturation": 0.9645,
         "active_listings": 133,
-        "sold_7d": 27.0,
-        "new_7d": 57.0,
+        "sold_7d": 11.0,
+        "new_7d": 32.0,
         "status": "ok",
         "basis": {
           "days": 176,
@@ -1630,13 +1630,13 @@
       "signal": {
         "label": "Demand building",
         "tone": "warm",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 17% \u00b7 supply \u00d70.96",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 8% \u00b7 supply \u00d70.96",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "tightening",
           "price_pct": 0.0,
-          "demand_pressure": 16.875,
+          "demand_pressure": 7.6389,
           "supply_saturation": 0.9645
         }
       },
@@ -1653,17 +1653,17 @@
       "image_small": "https://images.pokemontcg.io/sv4pt5/238.png",
       "image_large": "https://images.pokemontcg.io/sv4pt5/238_hires.png",
       "market_price": 5.97,
-      "expected_price": 19.8732,
+      "expected_price": 19.8738,
       "raw_diff": 13.9,
-      "residual_pct": -0.699595,
+      "residual_pct": -0.699604,
       "iq_score": 67.37,
       "cluster": "Trainer \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 3.3784,
+        "demand_pressure": 2.0548,
         "supply_saturation": 0.984,
         "active_listings": 143,
-        "sold_7d": 5.0,
-        "new_7d": 8.0,
+        "sold_7d": 3.0,
+        "new_7d": 5.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -1683,13 +1683,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 3%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 2%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 3.3784,
+          "demand_pressure": 2.0548,
           "supply_saturation": 0.984
         }
       },
@@ -1706,17 +1706,17 @@
       "image_small": "https://images.pokemontcg.io/sv3pt5/174.png",
       "image_large": "https://images.pokemontcg.io/sv3pt5/174_hires.png",
       "market_price": 17.3,
-      "expected_price": 30.1857,
-      "raw_diff": 12.89,
-      "residual_pct": -0.426882,
+      "expected_price": 30.1734,
+      "raw_diff": 12.87,
+      "residual_pct": -0.426647,
       "iq_score": 74.67,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 12.3288,
+        "demand_pressure": 7.2464,
         "supply_saturation": 0.9915,
         "active_listings": 128,
-        "sold_7d": 18.0,
-        "new_7d": 50.0,
+        "sold_7d": 10.0,
+        "new_7d": 36.0,
         "status": "ok",
         "basis": {
           "days": 176,
@@ -1736,13 +1736,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 12%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 7%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 12.3288,
+          "demand_pressure": 7.2464,
           "supply_saturation": 0.9915
         }
       },
@@ -1759,17 +1759,17 @@
       "image_small": "https://images.pokemontcg.io/sv8/243.png",
       "image_large": "https://images.pokemontcg.io/sv8/243_hires.png",
       "market_price": 7.17,
-      "expected_price": 20.0357,
+      "expected_price": 20.0411,
       "raw_diff": 12.87,
-      "residual_pct": -0.642139,
+      "residual_pct": -0.642236,
       "iq_score": 65.5,
       "cluster": "Trainer \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 6.044,
+        "demand_pressure": 1.7241,
         "supply_saturation": 1.0387,
         "active_listings": 171,
-        "sold_7d": 11.0,
-        "new_7d": 23.0,
+        "sold_7d": 3.0,
+        "new_7d": 11.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -1789,13 +1789,13 @@
       "signal": {
         "label": "Supply building",
         "tone": "cool",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 6% \u00b7 supply \u00d71.04",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 2% \u00b7 supply \u00d71.04",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "loosening",
           "price_pct": 0.0,
-          "demand_pressure": 6.044,
+          "demand_pressure": 1.7241,
           "supply_saturation": 1.0387
         }
       },
@@ -1812,17 +1812,17 @@
       "image_small": "https://images.pokemontcg.io/sv10/235.png",
       "image_large": "https://images.pokemontcg.io/sv10/235_hires.png",
       "market_price": 19.79,
-      "expected_price": 32.458,
-      "raw_diff": 12.67,
-      "residual_pct": -0.39029,
+      "expected_price": 32.4331,
+      "raw_diff": 12.64,
+      "residual_pct": -0.389822,
       "iq_score": 68.9,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 8.5366,
+        "demand_pressure": 6.8323,
         "supply_saturation": 0.9825,
         "active_listings": 150,
-        "sold_7d": 14.0,
-        "new_7d": 19.0,
+        "sold_7d": 11.0,
+        "new_7d": 13.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -1842,13 +1842,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 9%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 7%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 8.5366,
+          "demand_pressure": 6.8323,
           "supply_saturation": 0.9825
         }
       },
@@ -1865,17 +1865,17 @@
       "image_small": "https://images.pokemontcg.io/sv6/176.png",
       "image_large": "https://images.pokemontcg.io/sv6/176_hires.png",
       "market_price": 4.18,
-      "expected_price": 16.8145,
+      "expected_price": 16.8063,
       "raw_diff": 12.63,
-      "residual_pct": -0.751406,
+      "residual_pct": -0.751283,
       "iq_score": 68.59,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 6.1453,
+        "demand_pressure": 3.4483,
         "supply_saturation": 1.0053,
         "active_listings": 168,
-        "sold_7d": 11.0,
-        "new_7d": 19.0,
+        "sold_7d": 6.0,
+        "new_7d": 10.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -1895,13 +1895,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 6%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 3%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 6.1453,
+          "demand_pressure": 3.4483,
           "supply_saturation": 1.0053
         }
       },
@@ -1918,17 +1918,17 @@
       "image_small": "https://images.pokemontcg.io/sv7/168.png",
       "image_large": "https://images.pokemontcg.io/sv7/168_hires.png",
       "market_price": 19.33,
-      "expected_price": 31.5081,
+      "expected_price": 31.5109,
       "raw_diff": 12.18,
-      "residual_pct": -0.386507,
+      "residual_pct": -0.386561,
       "iq_score": 70.29,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 2.649,
+        "demand_pressure": 1.3423,
         "supply_saturation": 1.0074,
         "active_listings": 147,
-        "sold_7d": 4.0,
-        "new_7d": 14.0,
+        "sold_7d": 2.0,
+        "new_7d": 10.0,
         "status": "ok",
         "basis": {
           "days": 176,
@@ -1948,13 +1948,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 3%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 1%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 2.649,
+          "demand_pressure": 1.3423,
           "supply_saturation": 1.0074
         }
       },
@@ -1971,17 +1971,17 @@
       "image_small": "https://images.pokemontcg.io/sv6/182.png",
       "image_large": "https://images.pokemontcg.io/sv6/182_hires.png",
       "market_price": 3.73,
-      "expected_price": 15.7082,
-      "raw_diff": 11.98,
-      "residual_pct": -0.762544,
+      "expected_price": 15.7015,
+      "raw_diff": 11.97,
+      "residual_pct": -0.762443,
       "iq_score": 66.47,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 2.6316,
+        "demand_pressure": 0.5376,
         "supply_saturation": 1.0212,
         "active_listings": 185,
-        "sold_7d": 5.0,
-        "new_7d": 15.0,
+        "sold_7d": 1.0,
+        "new_7d": 9.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -2001,13 +2001,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 3%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 1%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 2.6316,
+          "demand_pressure": 0.5376,
           "supply_saturation": 1.0212
         }
       },
@@ -2024,17 +2024,17 @@
       "image_small": "https://images.pokemontcg.io/sv6/177.png",
       "image_large": "https://images.pokemontcg.io/sv6/177_hires.png",
       "market_price": 4.61,
-      "expected_price": 16.2645,
+      "expected_price": 16.257,
       "raw_diff": 11.65,
-      "residual_pct": -0.716561,
+      "residual_pct": -0.71643,
       "iq_score": 67.55,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 9.2233,
+        "demand_pressure": 4.1026,
         "supply_saturation": 0.9938,
         "active_listings": 187,
-        "sold_7d": 19.0,
-        "new_7d": 28.0,
+        "sold_7d": 8.0,
+        "new_7d": 12.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -2054,13 +2054,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 9%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 4%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 9.2233,
+          "demand_pressure": 4.1026,
           "supply_saturation": 0.9938
         }
       },
@@ -2077,17 +2077,17 @@
       "image_small": "https://images.pokemontcg.io/sv6/178.png",
       "image_large": "https://images.pokemontcg.io/sv6/178_hires.png",
       "market_price": 5.27,
-      "expected_price": 16.1265,
-      "raw_diff": 10.86,
-      "residual_pct": -0.673208,
+      "expected_price": 16.1192,
+      "raw_diff": 10.85,
+      "residual_pct": -0.67306,
       "iq_score": 67.29,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 4.7619,
+        "demand_pressure": 0.5525,
         "supply_saturation": 1.0128,
         "active_listings": 180,
-        "sold_7d": 9.0,
-        "new_7d": 21.0,
+        "sold_7d": 1.0,
+        "new_7d": 8.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -2107,13 +2107,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 5%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 1%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 4.7619,
+          "demand_pressure": 0.5525,
           "supply_saturation": 1.0128
         }
       },
@@ -2130,17 +2130,17 @@
       "image_small": "https://images.pokemontcg.io/sv7/171.png",
       "image_large": "https://images.pokemontcg.io/sv7/171_hires.png",
       "market_price": 11.51,
-      "expected_price": 21.3023,
+      "expected_price": 21.3035,
       "raw_diff": 9.79,
-      "residual_pct": -0.459683,
+      "residual_pct": -0.459714,
       "iq_score": 70.29,
       "cluster": "Trainer \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 4.0698,
+        "demand_pressure": 2.9412,
         "supply_saturation": 0.9809,
         "active_listings": 165,
-        "sold_7d": 7.0,
-        "new_7d": 10.0,
+        "sold_7d": 5.0,
+        "new_7d": 7.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -2160,13 +2160,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 4%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 3%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 4.0698,
+          "demand_pressure": 2.9412,
           "supply_saturation": 0.9809
         }
       },
@@ -2183,17 +2183,17 @@
       "image_small": "https://images.pokemontcg.io/sv6/174.png",
       "image_large": "https://images.pokemontcg.io/sv6/174_hires.png",
       "market_price": 7.63,
-      "expected_price": 17.2419,
-      "raw_diff": 9.61,
-      "residual_pct": -0.557472,
+      "expected_price": 17.233,
+      "raw_diff": 9.6,
+      "residual_pct": -0.557244,
       "iq_score": 69.36,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 3.4483,
+        "demand_pressure": 1.1765,
         "supply_saturation": 0.988,
         "active_listings": 168,
-        "sold_7d": 6.0,
-        "new_7d": 21.0,
+        "sold_7d": 2.0,
+        "new_7d": 14.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -2213,13 +2213,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 3%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 1%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 3.4483,
+          "demand_pressure": 1.1765,
           "supply_saturation": 0.988
         }
       },
@@ -2236,17 +2236,17 @@
       "image_small": "https://images.pokemontcg.io/sv4pt5/235.png",
       "image_large": "https://images.pokemontcg.io/sv4pt5/235_hires.png",
       "market_price": 8.4,
-      "expected_price": 17.952,
-      "raw_diff": 9.55,
-      "residual_pct": -0.532087,
+      "expected_price": 17.9573,
+      "raw_diff": 9.56,
+      "residual_pct": -0.532225,
       "iq_score": 60.49,
       "cluster": "Trainer \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 3.3149,
+        "demand_pressure": 1.1299,
         "supply_saturation": 0.9998,
         "active_listings": 175,
-        "sold_7d": 6.0,
-        "new_7d": 10.0,
+        "sold_7d": 2.0,
+        "new_7d": 4.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -2266,13 +2266,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 3%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 1%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 3.3149,
+          "demand_pressure": 1.1299,
           "supply_saturation": 0.9998
         }
       },
@@ -2295,11 +2295,11 @@
       "iq_score": 81.99,
       "cluster": "Pok\u00e9mon \u00b7 Hyper Rare",
       "dynamics": {
-        "demand_pressure": 6.5934,
+        "demand_pressure": 2.8571,
         "supply_saturation": 1.0256,
         "active_listings": 170,
-        "sold_7d": 12.0,
-        "new_7d": 32.0,
+        "sold_7d": 5.0,
+        "new_7d": 21.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -2319,13 +2319,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 7%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 3%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 6.5934,
+          "demand_pressure": 2.8571,
           "supply_saturation": 1.0256
         }
       },
@@ -2342,17 +2342,17 @@
       "image_small": "https://images.pokemontcg.io/sv9/166.png",
       "image_large": "https://images.pokemontcg.io/sv9/166_hires.png",
       "market_price": 2.13,
-      "expected_price": 11.4105,
-      "raw_diff": 9.28,
-      "residual_pct": -0.81333,
+      "expected_price": 11.3999,
+      "raw_diff": 9.27,
+      "residual_pct": -0.813156,
       "iq_score": 73.28,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 9.7938,
+        "demand_pressure": 4.3716,
         "supply_saturation": 0.9813,
         "active_listings": 175,
-        "sold_7d": 19.0,
-        "new_7d": 27.0,
+        "sold_7d": 8.0,
+        "new_7d": 8.0,
         "status": "ok",
         "basis": {
           "days": 174,
@@ -2372,13 +2372,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 10%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 4%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 9.7938,
+          "demand_pressure": 4.3716,
           "supply_saturation": 0.9813
         }
       },
@@ -2395,17 +2395,17 @@
       "image_small": "https://images.pokemontcg.io/sv7/155.png",
       "image_large": "https://images.pokemontcg.io/sv7/155_hires.png",
       "market_price": 3.97,
-      "expected_price": 12.9035,
+      "expected_price": 12.8967,
       "raw_diff": 8.93,
-      "residual_pct": -0.692332,
+      "residual_pct": -0.692168,
       "iq_score": 66.79,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 5.2356,
+        "demand_pressure": 2.1622,
         "supply_saturation": 1.0033,
         "active_listings": 181,
-        "sold_7d": 10.0,
-        "new_7d": 23.0,
+        "sold_7d": 4.0,
+        "new_7d": 12.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -2425,13 +2425,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 5%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 2%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 5.2356,
+          "demand_pressure": 2.1622,
           "supply_saturation": 1.0033
         }
       },
@@ -2448,17 +2448,17 @@
       "image_small": "https://images.pokemontcg.io/sv6/179.png",
       "image_large": "https://images.pokemontcg.io/sv6/179_hires.png",
       "market_price": 5.23,
-      "expected_price": 14.0922,
+      "expected_price": 14.0877,
       "raw_diff": 8.86,
-      "residual_pct": -0.628873,
+      "residual_pct": -0.628753,
       "iq_score": 63.1,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 4.6154,
+        "demand_pressure": 1.5873,
         "supply_saturation": 1.0039,
         "active_listings": 186,
-        "sold_7d": 9.0,
-        "new_7d": 12.0,
+        "sold_7d": 3.0,
+        "new_7d": 1.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -2478,13 +2478,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 5%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 2%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 4.6154,
+          "demand_pressure": 1.5873,
           "supply_saturation": 1.0039
         }
       },
@@ -2501,17 +2501,17 @@
       "image_small": "https://images.pokemontcg.io/sv8/196.png",
       "image_large": "https://images.pokemontcg.io/sv8/196_hires.png",
       "market_price": 2.62,
-      "expected_price": 11.4374,
-      "raw_diff": 8.82,
-      "residual_pct": -0.770926,
+      "expected_price": 11.4309,
+      "raw_diff": 8.81,
+      "residual_pct": -0.770797,
       "iq_score": 65.56,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 6.0302,
+        "demand_pressure": 2.6042,
         "supply_saturation": 1.0038,
         "active_listings": 187,
-        "sold_7d": 12.0,
-        "new_7d": 22.0,
+        "sold_7d": 5.0,
+        "new_7d": 11.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -2531,13 +2531,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 6%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 3%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 6.0302,
+          "demand_pressure": 2.6042,
           "supply_saturation": 1.0038
         }
       },
@@ -2554,17 +2554,17 @@
       "image_small": "https://images.pokemontcg.io/sv5/174.png",
       "image_large": "https://images.pokemontcg.io/sv5/174_hires.png",
       "market_price": 10.82,
-      "expected_price": 19.6278,
-      "raw_diff": 8.81,
-      "residual_pct": -0.448742,
+      "expected_price": 19.6185,
+      "raw_diff": 8.8,
+      "residual_pct": -0.44848,
       "iq_score": 70.15,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 5.4264,
+        "demand_pressure": 4.6875,
         "supply_saturation": 0.9561,
         "active_listings": 122,
-        "sold_7d": 7.0,
-        "new_7d": 7.0,
+        "sold_7d": 6.0,
+        "new_7d": 5.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -2590,7 +2590,7 @@
           "price_state": "flat",
           "market_state": "tightening",
           "price_pct": 0.0,
-          "demand_pressure": 5.4264,
+          "demand_pressure": 4.6875,
           "supply_saturation": 0.9561
         }
       },
@@ -2607,17 +2607,17 @@
       "image_small": "https://images.pokemontcg.io/sv6/183.png",
       "image_large": "https://images.pokemontcg.io/sv6/183_hires.png",
       "market_price": 5.85,
-      "expected_price": 14.6087,
-      "raw_diff": 8.76,
-      "residual_pct": -0.599555,
+      "expected_price": 14.6035,
+      "raw_diff": 8.75,
+      "residual_pct": -0.599412,
       "iq_score": 64.22,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 4.9451,
+        "demand_pressure": 2.2599,
         "supply_saturation": 0.999,
         "active_listings": 173,
-        "sold_7d": 9.0,
-        "new_7d": 19.0,
+        "sold_7d": 4.0,
+        "new_7d": 11.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -2637,13 +2637,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 5%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 2%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 4.9451,
+          "demand_pressure": 2.2599,
           "supply_saturation": 0.999
         }
       },
@@ -2662,17 +2662,17 @@
       "image_small": "https://images.pokemontcg.io/sv6/214.png",
       "image_large": "https://images.pokemontcg.io/sv6/214_hires.png",
       "market_price": 317.44,
-      "expected_price": 193.7392,
-      "raw_diff": -123.7,
-      "residual_pct": 0.638492,
+      "expected_price": 193.7994,
+      "raw_diff": -123.64,
+      "residual_pct": 0.637982,
       "iq_score": 84.54,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 9.6774,
+        "demand_pressure": 7.6923,
         "supply_saturation": 1.0116,
         "active_listings": 84,
-        "sold_7d": 9.0,
-        "new_7d": 20.0,
+        "sold_7d": 7.0,
+        "new_7d": 17.0,
         "status": "ok",
         "basis": {
           "days": 176,
@@ -2692,13 +2692,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 10%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 8%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 9.6774,
+          "demand_pressure": 7.6923,
           "supply_saturation": 1.0116
         }
       },
@@ -2715,17 +2715,17 @@
       "image_small": "https://images.pokemontcg.io/me1/188.png",
       "image_large": "https://images.pokemontcg.io/me1/188_hires.png",
       "market_price": 225.54,
-      "expected_price": 157.5129,
-      "raw_diff": -68.03,
-      "residual_pct": 0.431883,
+      "expected_price": 157.0863,
+      "raw_diff": -68.45,
+      "residual_pct": 0.435772,
       "iq_score": 85.49,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 30.1205,
+        "demand_pressure": 29.2683,
         "supply_saturation": 0.847,
         "active_listings": 58,
-        "sold_7d": 25.0,
-        "new_7d": 37.0,
+        "sold_7d": 24.0,
+        "new_7d": 35.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -2745,13 +2745,13 @@
       "signal": {
         "label": "Demand building",
         "tone": "warm",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 30% \u00b7 supply \u00d70.85",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 29% \u00b7 supply \u00d70.85",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "tightening",
           "price_pct": 0.0,
-          "demand_pressure": 30.1205,
+          "demand_pressure": 29.2683,
           "supply_saturation": 0.847
         }
       },
@@ -2768,17 +2768,17 @@
       "image_small": "https://images.pokemontcg.io/sv10/232.png",
       "image_large": "https://images.pokemontcg.io/sv10/232_hires.png",
       "market_price": 185.63,
-      "expected_price": 135.8005,
-      "raw_diff": -49.83,
-      "residual_pct": 0.366932,
+      "expected_price": 135.6806,
+      "raw_diff": -49.95,
+      "residual_pct": 0.36814,
       "iq_score": 79.83,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 16.5289,
+        "demand_pressure": 12.931,
         "supply_saturation": 0.9674,
         "active_listings": 101,
-        "sold_7d": 20.0,
-        "new_7d": 37.0,
+        "sold_7d": 15.0,
+        "new_7d": 29.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -2798,13 +2798,13 @@
       "signal": {
         "label": "Demand building",
         "tone": "warm",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 17% \u00b7 supply \u00d70.97",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 13% \u00b7 supply \u00d70.97",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "tightening",
           "price_pct": 0.0,
-          "demand_pressure": 16.5289,
+          "demand_pressure": 12.931,
           "supply_saturation": 0.9674
         }
       },
@@ -2821,17 +2821,17 @@
       "image_small": "https://images.pokemontcg.io/sv3pt5/199.png",
       "image_large": "https://images.pokemontcg.io/sv3pt5/199_hires.png",
       "market_price": 323.37,
-      "expected_price": 277.2721,
-      "raw_diff": -46.1,
-      "residual_pct": 0.166255,
+      "expected_price": 277.5743,
+      "raw_diff": -45.8,
+      "residual_pct": 0.164986,
       "iq_score": 88.94,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 20.8333,
+        "demand_pressure": 13.6364,
         "supply_saturation": 1.0022,
         "active_listings": 95,
-        "sold_7d": 25.0,
-        "new_7d": 51.0,
+        "sold_7d": 15.0,
+        "new_7d": 34.0,
         "status": "ok",
         "basis": {
           "days": 176,
@@ -2849,15 +2849,15 @@
         "n": 176
       },
       "signal": {
-        "label": "Demand building",
-        "tone": "warm",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 21%",
+        "label": "Quiet \u2014 no recent divergence",
+        "tone": "neutral",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 14%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
-          "market_state": "tightening",
+          "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 20.8333,
+          "demand_pressure": 13.6364,
           "supply_saturation": 1.0022
         }
       },
@@ -2874,17 +2874,17 @@
       "image_small": "https://images.pokemontcg.io/me1/187.png",
       "image_large": "https://images.pokemontcg.io/me1/187_hires.png",
       "market_price": 167.44,
-      "expected_price": 138.7639,
-      "raw_diff": -28.68,
-      "residual_pct": 0.206654,
+      "expected_price": 138.3895,
+      "raw_diff": -29.05,
+      "residual_pct": 0.209919,
       "iq_score": 84.52,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 29.4118,
+        "demand_pressure": 27.2727,
         "supply_saturation": 0.8975,
         "active_listings": 48,
-        "sold_7d": 20.0,
-        "new_7d": 23.0,
+        "sold_7d": 18.0,
+        "new_7d": 20.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -2904,13 +2904,13 @@
       "signal": {
         "label": "Demand building",
         "tone": "warm",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 29% \u00b7 supply \u00d70.90",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 27% \u00b7 supply \u00d70.90",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "tightening",
           "price_pct": 0.0,
-          "demand_pressure": 29.4118,
+          "demand_pressure": 27.2727,
           "supply_saturation": 0.8975
         }
       },
@@ -2927,17 +2927,17 @@
       "image_small": "https://images.pokemontcg.io/me1/178.png",
       "image_large": "https://images.pokemontcg.io/me1/178_hires.png",
       "market_price": 171.05,
-      "expected_price": 143.6745,
-      "raw_diff": -27.38,
-      "residual_pct": 0.190538,
+      "expected_price": 143.4908,
+      "raw_diff": -27.56,
+      "residual_pct": 0.192063,
       "iq_score": 79.95,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 16.0,
+        "demand_pressure": 12.5,
         "supply_saturation": 0.9826,
         "active_listings": 105,
-        "sold_7d": 20.0,
-        "new_7d": 37.0,
+        "sold_7d": 15.0,
+        "new_7d": 29.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -2955,15 +2955,15 @@
         "n": 175
       },
       "signal": {
-        "label": "Demand building",
-        "tone": "warm",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 16%",
+        "label": "Quiet \u2014 no recent divergence",
+        "tone": "neutral",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 12%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
-          "market_state": "tightening",
+          "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 16.0,
+          "demand_pressure": 12.5,
           "supply_saturation": 0.9826
         }
       },
@@ -2980,17 +2980,17 @@
       "image_small": "https://images.pokemontcg.io/sv8/237.png",
       "image_large": "https://images.pokemontcg.io/sv8/237_hires.png",
       "market_price": 104.72,
-      "expected_price": 86.9247,
-      "raw_diff": -17.8,
-      "residual_pct": 0.204721,
+      "expected_price": 86.9092,
+      "raw_diff": -17.81,
+      "residual_pct": 0.204936,
       "iq_score": 77.56,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 11.2069,
+        "demand_pressure": 8.0357,
         "supply_saturation": 0.9548,
         "active_listings": 103,
-        "sold_7d": 13.0,
-        "new_7d": 19.0,
+        "sold_7d": 9.0,
+        "new_7d": 12.0,
         "status": "ok",
         "basis": {
           "days": 176,
@@ -3010,13 +3010,13 @@
       "signal": {
         "label": "Demand building",
         "tone": "warm",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 11% \u00b7 supply \u00d70.95",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 8% \u00b7 supply \u00d70.95",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "tightening",
           "price_pct": 0.0,
-          "demand_pressure": 11.2069,
+          "demand_pressure": 8.0357,
           "supply_saturation": 0.9548
         }
       },
@@ -3033,17 +3033,17 @@
       "image_small": "https://images.pokemontcg.io/sv8/238.png",
       "image_large": "https://images.pokemontcg.io/sv8/238_hires.png",
       "market_price": 274.44,
-      "expected_price": 262.0808,
-      "raw_diff": -12.36,
-      "residual_pct": 0.047158,
+      "expected_price": 262.0108,
+      "raw_diff": -12.43,
+      "residual_pct": 0.047438,
       "iq_score": 85.99,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 12.3711,
+        "demand_pressure": 8.6022,
         "supply_saturation": 1.0635,
         "active_listings": 85,
-        "sold_7d": 12.0,
-        "new_7d": 16.0,
+        "sold_7d": 8.0,
+        "new_7d": 9.0,
         "status": "ok",
         "basis": {
           "days": 176,
@@ -3063,13 +3063,13 @@
       "signal": {
         "label": "Supply building",
         "tone": "cool",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 12% \u00b7 supply \u00d71.06",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 9% \u00b7 supply \u00d71.06",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "loosening",
           "price_pct": 0.0,
-          "demand_pressure": 12.3711,
+          "demand_pressure": 8.6022,
           "supply_saturation": 1.0635
         }
       },
@@ -3086,17 +3086,17 @@
       "image_small": "https://images.pokemontcg.io/sv4pt5/233.png",
       "image_large": "https://images.pokemontcg.io/sv4pt5/233_hires.png",
       "market_price": 167.23,
-      "expected_price": 156.1225,
-      "raw_diff": -11.11,
-      "residual_pct": 0.071146,
+      "expected_price": 156.235,
+      "raw_diff": -10.99,
+      "residual_pct": 0.070375,
       "iq_score": 83.6,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 12.2807,
+        "demand_pressure": 9.9099,
         "supply_saturation": 0.9902,
         "active_listings": 100,
-        "sold_7d": 14.0,
-        "new_7d": 17.0,
+        "sold_7d": 11.0,
+        "new_7d": 12.0,
         "status": "ok",
         "basis": {
           "days": 176,
@@ -3116,13 +3116,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 12%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 10%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 12.2807,
+          "demand_pressure": 9.9099,
           "supply_saturation": 0.9902
         }
       },
@@ -3139,9 +3139,9 @@
       "image_small": "https://images.pokemontcg.io/sv4pt5/116.png",
       "image_large": "https://images.pokemontcg.io/sv4pt5/116_hires.png",
       "market_price": 19.61,
-      "expected_price": 11.7512,
+      "expected_price": 11.7466,
       "raw_diff": -7.86,
-      "residual_pct": 0.668765,
+      "residual_pct": 0.669413,
       "iq_score": 75.31,
       "cluster": "Pok\u00e9mon \u00b7 Shiny Rare",
       "dynamics": {
@@ -3149,7 +3149,7 @@
         "supply_saturation": 0.9982,
         "active_listings": 94,
         "sold_7d": 6.0,
-        "new_7d": 9.0,
+        "new_7d": 8.0,
         "status": "ok",
         "basis": {
           "days": 176,
@@ -3192,17 +3192,17 @@
       "image_small": "https://images.pokemontcg.io/sv4pt5/174.png",
       "image_large": "https://images.pokemontcg.io/sv4pt5/174_hires.png",
       "market_price": 19.51,
-      "expected_price": 12.0616,
+      "expected_price": 12.0568,
       "raw_diff": -7.45,
-      "residual_pct": 0.617526,
+      "residual_pct": 0.618172,
       "iq_score": 75.76,
       "cluster": "Pok\u00e9mon \u00b7 Shiny Rare",
       "dynamics": {
-        "demand_pressure": 3.3333,
+        "demand_pressure": 2.521,
         "supply_saturation": 0.9843,
         "active_listings": 116,
-        "sold_7d": 4.0,
-        "new_7d": 9.0,
+        "sold_7d": 3.0,
+        "new_7d": 7.0,
         "status": "ok",
         "basis": {
           "days": 176,
@@ -3228,7 +3228,7 @@
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 3.3333,
+          "demand_pressure": 2.521,
           "supply_saturation": 0.9843
         }
       },
@@ -3245,17 +3245,17 @@
       "image_small": "https://images.pokemontcg.io/me1/133.png",
       "image_large": "https://images.pokemontcg.io/me1/133_hires.png",
       "market_price": 16.61,
-      "expected_price": 9.5494,
-      "raw_diff": -7.06,
-      "residual_pct": 0.739383,
+      "expected_price": 9.5375,
+      "raw_diff": -7.07,
+      "residual_pct": 0.741541,
       "iq_score": 76.82,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 17.4157,
+        "demand_pressure": 11.976,
         "supply_saturation": 1.0629,
         "active_listings": 147,
-        "sold_7d": 31.0,
-        "new_7d": 44.0,
+        "sold_7d": 20.0,
+        "new_7d": 27.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -3273,15 +3273,15 @@
         "n": 175
       },
       "signal": {
-        "label": "Quiet \u2014 no recent divergence",
-        "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 17% \u00b7 supply \u00d71.06",
+        "label": "Supply building",
+        "tone": "cool",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 12% \u00b7 supply \u00d71.06",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
-          "market_state": "steady",
+          "market_state": "loosening",
           "price_pct": 0.0,
-          "demand_pressure": 17.4157,
+          "demand_pressure": 11.976,
           "supply_saturation": 1.0629
         }
       },
@@ -3298,9 +3298,9 @@
       "image_small": "https://images.pokemontcg.io/sv4pt5/132.png",
       "image_large": "https://images.pokemontcg.io/sv4pt5/132_hires.png",
       "market_price": 19.08,
-      "expected_price": 12.6145,
+      "expected_price": 12.6092,
       "raw_diff": -6.47,
-      "residual_pct": 0.512544,
+      "residual_pct": 0.513176,
       "iq_score": 76.54,
       "cluster": "Pok\u00e9mon \u00b7 Shiny Rare",
       "dynamics": {
@@ -3357,11 +3357,11 @@
       "iq_score": 77.36,
       "cluster": "Pok\u00e9mon \u00b7 Hyper Rare",
       "dynamics": {
-        "demand_pressure": 7.3826,
+        "demand_pressure": 5.4795,
         "supply_saturation": 1.0164,
         "active_listings": 138,
-        "sold_7d": 11.0,
-        "new_7d": 19.0,
+        "sold_7d": 8.0,
+        "new_7d": 13.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -3381,13 +3381,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 7%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 5%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 7.3826,
+          "demand_pressure": 5.4795,
           "supply_saturation": 1.0164
         }
       },
@@ -3404,17 +3404,17 @@
       "image_small": "https://images.pokemontcg.io/sv10/203.png",
       "image_large": "https://images.pokemontcg.io/sv10/203_hires.png",
       "market_price": 17.43,
-      "expected_price": 11.3644,
-      "raw_diff": -6.07,
-      "residual_pct": 0.533732,
+      "expected_price": 11.352,
+      "raw_diff": -6.08,
+      "residual_pct": 0.53541,
       "iq_score": 75.88,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 12.4183,
+        "demand_pressure": 8.8435,
         "supply_saturation": 0.999,
         "active_listings": 134,
-        "sold_7d": 19.0,
-        "new_7d": 35.0,
+        "sold_7d": 13.0,
+        "new_7d": 25.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -3434,67 +3434,14 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 12%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 9%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 12.4183,
+          "demand_pressure": 8.8435,
           "supply_saturation": 0.999
-        }
-      },
-      "edge": true,
-      "edge_reason": null
-    },
-    {
-      "id": "sv3pt5-186",
-      "name": "Ninetales ex",
-      "set_name": "151",
-      "set_id": "sv3pt5",
-      "rarity": "Ultra Rare",
-      "number": "186",
-      "image_small": "https://images.pokemontcg.io/sv3pt5/186.png",
-      "image_large": "https://images.pokemontcg.io/sv3pt5/186_hires.png",
-      "market_price": 14.11,
-      "expected_price": 8.8313,
-      "raw_diff": -5.28,
-      "residual_pct": 0.597719,
-      "iq_score": 71.93,
-      "cluster": "Pok\u00e9mon \u00b7 Ultra Rare",
-      "dynamics": {
-        "demand_pressure": 5.914,
-        "supply_saturation": 1.0237,
-        "active_listings": 175,
-        "sold_7d": 11.0,
-        "new_7d": 27.0,
-        "status": "ok",
-        "basis": {
-          "days": 176,
-          "short_window": 7,
-          "long_window": 30,
-          "short_active_avg": 169.2857,
-          "long_active_avg": 165.3667
-        }
-      },
-      "price_move": {
-        "pct": 0.0,
-        "days": 7,
-        "from_price": 14.11,
-        "to_price": 14.11,
-        "n": 176
-      },
-      "signal": {
-        "label": "Quiet \u2014 no recent divergence",
-        "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 6%",
-        "confidence": "full",
-        "basis": {
-          "price_state": "flat",
-          "market_state": "steady",
-          "price_pct": 0.0,
-          "demand_pressure": 5.914,
-          "supply_saturation": 1.0237
         }
       },
       "edge": true,
@@ -3510,17 +3457,17 @@
       "image_small": "https://images.pokemontcg.io/me1/179.png",
       "image_large": "https://images.pokemontcg.io/me1/179_hires.png",
       "market_price": 168.24,
-      "expected_price": 163.087,
-      "raw_diff": -5.15,
-      "residual_pct": 0.031596,
+      "expected_price": 162.8768,
+      "raw_diff": -5.36,
+      "residual_pct": 0.032928,
       "iq_score": 80.92,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 10.5769,
+        "demand_pressure": 8.8235,
         "supply_saturation": 1.0186,
         "active_listings": 93,
-        "sold_7d": 11.0,
-        "new_7d": 38.0,
+        "sold_7d": 9.0,
+        "new_7d": 34.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -3540,14 +3487,67 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 11%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 9%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 10.5769,
+          "demand_pressure": 8.8235,
           "supply_saturation": 1.0186
+        }
+      },
+      "edge": true,
+      "edge_reason": null
+    },
+    {
+      "id": "sv3pt5-186",
+      "name": "Ninetales ex",
+      "set_name": "151",
+      "set_id": "sv3pt5",
+      "rarity": "Ultra Rare",
+      "number": "186",
+      "image_small": "https://images.pokemontcg.io/sv3pt5/186.png",
+      "image_large": "https://images.pokemontcg.io/sv3pt5/186_hires.png",
+      "market_price": 14.11,
+      "expected_price": 8.8662,
+      "raw_diff": -5.24,
+      "residual_pct": 0.591436,
+      "iq_score": 71.93,
+      "cluster": "Pok\u00e9mon \u00b7 Ultra Rare",
+      "dynamics": {
+        "demand_pressure": 1.1299,
+        "supply_saturation": 1.0237,
+        "active_listings": 175,
+        "sold_7d": 2.0,
+        "new_7d": 12.0,
+        "status": "ok",
+        "basis": {
+          "days": 176,
+          "short_window": 7,
+          "long_window": 30,
+          "short_active_avg": 169.2857,
+          "long_active_avg": 165.3667
+        }
+      },
+      "price_move": {
+        "pct": 0.0,
+        "days": 7,
+        "from_price": 14.11,
+        "to_price": 14.11,
+        "n": 176
+      },
+      "signal": {
+        "label": "Quiet \u2014 no recent divergence",
+        "tone": "neutral",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 1%",
+        "confidence": "full",
+        "basis": {
+          "price_state": "flat",
+          "market_state": "steady",
+          "price_pct": 0.0,
+          "demand_pressure": 1.1299,
+          "supply_saturation": 1.0237
         }
       },
       "edge": true,
@@ -3563,17 +3563,17 @@
       "image_small": "https://images.pokemontcg.io/zsv10pt5/123.png",
       "image_large": "https://images.pokemontcg.io/zsv10pt5/123_hires.png",
       "market_price": 12.61,
-      "expected_price": 7.5624,
+      "expected_price": 7.5561,
       "raw_diff": -5.05,
-      "residual_pct": 0.667455,
+      "residual_pct": 0.66884,
       "iq_score": 66.22,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 3.0864,
+        "demand_pressure": 1.2579,
         "supply_saturation": 1.0512,
         "active_listings": 157,
-        "sold_7d": 5.0,
-        "new_7d": 16.0,
+        "sold_7d": 2.0,
+        "new_7d": 11.0,
         "status": "ok",
         "basis": {
           "days": 174,
@@ -3593,13 +3593,13 @@
       "signal": {
         "label": "Supply building",
         "tone": "cool",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 3% \u00b7 supply \u00d71.05",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 1% \u00b7 supply \u00d71.05",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "loosening",
           "price_pct": 0.0,
-          "demand_pressure": 3.0864,
+          "demand_pressure": 1.2579,
           "supply_saturation": 1.0512
         }
       },
@@ -3616,17 +3616,17 @@
       "image_small": "https://images.pokemontcg.io/sv9/162.png",
       "image_large": "https://images.pokemontcg.io/sv9/162_hires.png",
       "market_price": 11.54,
-      "expected_price": 6.7354,
-      "raw_diff": -4.8,
-      "residual_pct": 0.713346,
+      "expected_price": 6.7325,
+      "raw_diff": -4.81,
+      "residual_pct": 0.714072,
       "iq_score": 56.91,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 10.2564,
+        "demand_pressure": 6.4171,
         "supply_saturation": 1.0469,
         "active_listings": 175,
-        "sold_7d": 20.0,
-        "new_7d": 48.0,
+        "sold_7d": 12.0,
+        "new_7d": 35.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -3646,13 +3646,13 @@
       "signal": {
         "label": "Supply building",
         "tone": "cool",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 10% \u00b7 supply \u00d71.05",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 6% \u00b7 supply \u00d71.05",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "loosening",
           "price_pct": 0.0,
-          "demand_pressure": 10.2564,
+          "demand_pressure": 6.4171,
           "supply_saturation": 1.0469
         }
       },
@@ -3675,11 +3675,11 @@
       "iq_score": 74.75,
       "cluster": "Pok\u00e9mon \u00b7 Hyper Rare",
       "dynamics": {
-        "demand_pressure": 4.6296,
+        "demand_pressure": 3.7383,
         "supply_saturation": 0.9897,
         "active_listings": 103,
-        "sold_7d": 5.0,
-        "new_7d": 2.0,
+        "sold_7d": 4.0,
+        "new_7d": 1.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -3699,13 +3699,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 5%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 4%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 4.6296,
+          "demand_pressure": 3.7383,
           "supply_saturation": 0.9897
         }
       },
@@ -3722,9 +3722,9 @@
       "image_small": "https://images.pokemontcg.io/zsv10pt5/120.png",
       "image_large": "https://images.pokemontcg.io/zsv10pt5/120_hires.png",
       "market_price": 11.07,
-      "expected_price": 6.375,
+      "expected_price": 6.3708,
       "raw_diff": -4.7,
-      "residual_pct": 0.736466,
+      "residual_pct": 0.737623,
       "iq_score": 60.91,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
@@ -3732,7 +3732,7 @@
         "supply_saturation": 1.0076,
         "active_listings": 162,
         "sold_7d": 4.0,
-        "new_7d": 12.0,
+        "new_7d": 11.0,
         "status": "ok",
         "basis": {
           "days": 174,
@@ -3775,17 +3775,17 @@
       "image_small": "https://images.pokemontcg.io/sv9/161.png",
       "image_large": "https://images.pokemontcg.io/sv9/161_hires.png",
       "market_price": 15.1,
-      "expected_price": 10.4925,
-      "raw_diff": -4.61,
-      "residual_pct": 0.439119,
+      "expected_price": 10.4836,
+      "raw_diff": -4.62,
+      "residual_pct": 0.440343,
       "iq_score": 70.68,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 5.5215,
+        "demand_pressure": 2.5316,
         "supply_saturation": 1.0965,
         "active_listings": 154,
-        "sold_7d": 9.0,
-        "new_7d": 18.0,
+        "sold_7d": 4.0,
+        "new_7d": 10.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -3805,13 +3805,13 @@
       "signal": {
         "label": "Supply building",
         "tone": "cool",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 6% \u00b7 supply \u00d71.10",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 3% \u00b7 supply \u00d71.10",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "loosening",
           "price_pct": 0.0,
-          "demand_pressure": 5.5215,
+          "demand_pressure": 2.5316,
           "supply_saturation": 1.0965
         }
       },
@@ -3828,9 +3828,9 @@
       "image_small": "https://images.pokemontcg.io/zsv10pt5/99.png",
       "image_large": "https://images.pokemontcg.io/zsv10pt5/99_hires.png",
       "market_price": 11.51,
-      "expected_price": 7.106,
-      "raw_diff": -4.4,
-      "residual_pct": 0.619747,
+      "expected_price": 7.1006,
+      "raw_diff": -4.41,
+      "residual_pct": 0.620995,
       "iq_score": 64.29,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
@@ -3881,17 +3881,17 @@
       "image_small": "https://images.pokemontcg.io/sv7/152.png",
       "image_large": "https://images.pokemontcg.io/sv7/152_hires.png",
       "market_price": 15.77,
-      "expected_price": 11.4055,
-      "raw_diff": -4.36,
-      "residual_pct": 0.382669,
+      "expected_price": 11.4008,
+      "raw_diff": -4.37,
+      "residual_pct": 0.383242,
       "iq_score": 62.96,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 4.2857,
+        "demand_pressure": 2.8986,
         "supply_saturation": 0.979,
         "active_listings": 134,
-        "sold_7d": 6.0,
-        "new_7d": 11.0,
+        "sold_7d": 4.0,
+        "new_7d": 7.0,
         "status": "ok",
         "basis": {
           "days": 176,
@@ -3911,13 +3911,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 4%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 3%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 4.2857,
+          "demand_pressure": 2.8986,
           "supply_saturation": 0.979
         }
       },
@@ -3940,11 +3940,11 @@
       "iq_score": 75.67,
       "cluster": "Pok\u00e9mon \u00b7 Hyper Rare",
       "dynamics": {
-        "demand_pressure": 3.0303,
+        "demand_pressure": 2.2901,
         "supply_saturation": 0.9938,
         "active_listings": 128,
-        "sold_7d": 4.0,
-        "new_7d": 17.0,
+        "sold_7d": 3.0,
+        "new_7d": 14.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -3964,13 +3964,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 3%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 2%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 3.0303,
+          "demand_pressure": 2.2901,
           "supply_saturation": 0.9938
         }
       },
@@ -3987,17 +3987,17 @@
       "image_small": "https://images.pokemontcg.io/sv6/200.png",
       "image_large": "https://images.pokemontcg.io/sv6/200_hires.png",
       "market_price": 10.28,
-      "expected_price": 6.1567,
+      "expected_price": 6.1627,
       "raw_diff": -4.12,
-      "residual_pct": 0.669713,
+      "residual_pct": 0.668098,
       "iq_score": 66.95,
       "cluster": "Pok\u00e9mon \u00b7 Ultra Rare",
       "dynamics": {
-        "demand_pressure": 3.4884,
+        "demand_pressure": 1.1905,
         "supply_saturation": 1.0046,
         "active_listings": 166,
-        "sold_7d": 6.0,
-        "new_7d": 10.0,
+        "sold_7d": 2.0,
+        "new_7d": 3.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -4017,13 +4017,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 3%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 1%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 3.4884,
+          "demand_pressure": 1.1905,
           "supply_saturation": 1.0046
         }
       },
@@ -4040,17 +4040,17 @@
       "image_small": "https://images.pokemontcg.io/sv6/186.png",
       "image_large": "https://images.pokemontcg.io/sv6/186_hires.png",
       "market_price": 19.85,
-      "expected_price": 15.8614,
-      "raw_diff": -3.99,
-      "residual_pct": 0.251466,
+      "expected_price": 15.8545,
+      "raw_diff": -4.0,
+      "residual_pct": 0.252013,
       "iq_score": 66.77,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 6.3291,
+        "demand_pressure": 3.8961,
         "supply_saturation": 0.9859,
         "active_listings": 148,
-        "sold_7d": 10.0,
-        "new_7d": 26.0,
+        "sold_7d": 6.0,
+        "new_7d": 19.0,
         "status": "ok",
         "basis": {
           "days": 176,
@@ -4070,13 +4070,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 6%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 4%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 6.3291,
+          "demand_pressure": 3.8961,
           "supply_saturation": 0.9859
         }
       },
@@ -4093,9 +4093,9 @@
       "image_small": "https://images.pokemontcg.io/zsv10pt5/90.png",
       "image_large": "https://images.pokemontcg.io/zsv10pt5/90_hires.png",
       "market_price": 9.36,
-      "expected_price": 5.4512,
+      "expected_price": 5.4484,
       "raw_diff": -3.91,
-      "residual_pct": 0.71704,
+      "residual_pct": 0.717925,
       "iq_score": 56.06,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
@@ -4146,17 +4146,17 @@
       "image_small": "https://images.pokemontcg.io/sv6pt5/77.png",
       "image_large": "https://images.pokemontcg.io/sv6pt5/77_hires.png",
       "market_price": 16.67,
-      "expected_price": 12.7996,
-      "raw_diff": -3.87,
-      "residual_pct": 0.302385,
+      "expected_price": 12.7943,
+      "raw_diff": -3.88,
+      "residual_pct": 0.302925,
       "iq_score": 63.11,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 3.937,
+        "demand_pressure": 3.1746,
         "supply_saturation": 1.0658,
         "active_listings": 122,
-        "sold_7d": 5.0,
-        "new_7d": 12.0,
+        "sold_7d": 4.0,
+        "new_7d": 10.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -4176,13 +4176,13 @@
       "signal": {
         "label": "Supply building",
         "tone": "cool",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 4% \u00b7 supply \u00d71.07",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 3% \u00b7 supply \u00d71.07",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "loosening",
           "price_pct": 0.0,
-          "demand_pressure": 3.937,
+          "demand_pressure": 3.1746,
           "supply_saturation": 1.0658
         }
       },
@@ -4199,17 +4199,17 @@
       "image_small": "https://images.pokemontcg.io/zsv10pt5/110.png",
       "image_large": "https://images.pokemontcg.io/zsv10pt5/110_hires.png",
       "market_price": 9.31,
-      "expected_price": 5.4512,
+      "expected_price": 5.4484,
       "raw_diff": -3.86,
-      "residual_pct": 0.707868,
+      "residual_pct": 0.708748,
       "iq_score": 56.06,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 3.681,
+        "demand_pressure": 2.4845,
         "supply_saturation": 1.038,
         "active_listings": 157,
-        "sold_7d": 6.0,
-        "new_7d": 25.0,
+        "sold_7d": 4.0,
+        "new_7d": 21.0,
         "status": "ok",
         "basis": {
           "days": 174,
@@ -4229,13 +4229,13 @@
       "signal": {
         "label": "Supply building",
         "tone": "cool",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 4% \u00b7 supply \u00d71.04",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 2% \u00b7 supply \u00d71.04",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "loosening",
           "price_pct": 0.0,
-          "demand_pressure": 3.681,
+          "demand_pressure": 2.4845,
           "supply_saturation": 1.038
         }
       },
@@ -4258,11 +4258,11 @@
       "iq_score": 65.62,
       "cluster": "Trainer \u00b7 Hyper Rare",
       "dynamics": {
-        "demand_pressure": 2.2857,
+        "demand_pressure": 1.1561,
         "supply_saturation": 1.0097,
         "active_listings": 171,
-        "sold_7d": 4.0,
-        "new_7d": 10.0,
+        "sold_7d": 2.0,
+        "new_7d": 7.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -4282,13 +4282,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 2%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 1%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 2.2857,
+          "demand_pressure": 1.1561,
           "supply_saturation": 1.0097
         }
       },
@@ -4305,17 +4305,17 @@
       "image_small": "https://images.pokemontcg.io/zsv10pt5/112.png",
       "image_large": "https://images.pokemontcg.io/zsv10pt5/112_hires.png",
       "market_price": 11.26,
-      "expected_price": 7.7438,
+      "expected_price": 7.7372,
       "raw_diff": -3.52,
-      "residual_pct": 0.45407,
+      "residual_pct": 0.455311,
       "iq_score": 66.95,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 8.1301,
+        "demand_pressure": 7.377,
         "supply_saturation": 1.016,
         "active_listings": 113,
-        "sold_7d": 10.0,
-        "new_7d": 8.0,
+        "sold_7d": 9.0,
+        "new_7d": 6.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -4335,13 +4335,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 8%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 7%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 8.1301,
+          "demand_pressure": 7.377,
           "supply_saturation": 1.016
         }
       },
@@ -4358,17 +4358,17 @@
       "image_small": "https://images.pokemontcg.io/zsv10pt5/103.png",
       "image_large": "https://images.pokemontcg.io/zsv10pt5/103_hires.png",
       "market_price": 8.87,
-      "expected_price": 5.4512,
+      "expected_price": 5.4484,
       "raw_diff": -3.42,
-      "residual_pct": 0.627152,
+      "residual_pct": 0.627991,
       "iq_score": 56.06,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 4.7619,
+        "demand_pressure": 4.0,
         "supply_saturation": 0.9945,
         "active_listings": 120,
-        "sold_7d": 6.0,
-        "new_7d": 8.0,
+        "sold_7d": 5.0,
+        "new_7d": 7.0,
         "status": "ok",
         "basis": {
           "days": 174,
@@ -4388,13 +4388,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 5%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 4%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 4.7619,
+          "demand_pressure": 4.0,
           "supply_saturation": 0.9945
         }
       },
@@ -4411,17 +4411,17 @@
       "image_small": "https://images.pokemontcg.io/sv8/204.png",
       "image_large": "https://images.pokemontcg.io/sv8/204_hires.png",
       "market_price": 12.16,
-      "expected_price": 8.7739,
+      "expected_price": 8.7712,
       "raw_diff": -3.39,
-      "residual_pct": 0.385926,
+      "residual_pct": 0.386354,
       "iq_score": 57.33,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 7.2222,
+        "demand_pressure": 5.1136,
         "supply_saturation": 1.0057,
         "active_listings": 167,
-        "sold_7d": 13.0,
-        "new_7d": 21.0,
+        "sold_7d": 9.0,
+        "new_7d": 14.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -4441,13 +4441,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 7%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 5%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 7.2222,
+          "demand_pressure": 5.1136,
           "supply_saturation": 1.0057
         }
       },
@@ -4470,11 +4470,11 @@
       "iq_score": 70.99,
       "cluster": "Trainer \u00b7 Hyper Rare",
       "dynamics": {
-        "demand_pressure": 3.8674,
+        "demand_pressure": 1.6949,
         "supply_saturation": 0.9998,
         "active_listings": 174,
-        "sold_7d": 7.0,
-        "new_7d": 11.0,
+        "sold_7d": 3.0,
+        "new_7d": 4.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -4494,67 +4494,14 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 4%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 2%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 3.8674,
+          "demand_pressure": 1.6949,
           "supply_saturation": 0.9998
-        }
-      },
-      "edge": true,
-      "edge_reason": null
-    },
-    {
-      "id": "me4-100",
-      "name": "Mega Greninja ex",
-      "set_name": "Chaos Rising",
-      "set_id": "me4",
-      "rarity": "Ultra Rare",
-      "number": "100",
-      "image_small": "https://images.scrydex.com/pokemon/me4-100/small",
-      "image_large": "https://images.scrydex.com/pokemon/me4-100/large",
-      "market_price": 7.66,
-      "expected_price": 4.3832,
-      "raw_diff": -3.28,
-      "residual_pct": 0.747583,
-      "iq_score": 65.97,
-      "cluster": "Pok\u00e9mon \u00b7 Ultra Rare",
-      "dynamics": {
-        "demand_pressure": 10.2273,
-        "supply_saturation": 1.0365,
-        "active_listings": 158,
-        "sold_7d": 18.0,
-        "new_7d": 32.0,
-        "status": "ok",
-        "basis": {
-          "days": 169,
-          "short_window": 7,
-          "long_window": 30,
-          "short_active_avg": 158.0,
-          "long_active_avg": 152.4333
-        }
-      },
-      "price_move": {
-        "pct": -11.75,
-        "days": 7,
-        "from_price": 8.68,
-        "to_price": 7.66,
-        "n": 168
-      },
-      "signal": {
-        "label": "Cooling \u2014 price and demand sliding",
-        "tone": "cold",
-        "detail": "price -11.8% (7d) \u00b7 sell-through 10% \u00b7 supply \u00d71.04",
-        "confidence": "full",
-        "basis": {
-          "price_state": "down",
-          "market_state": "loosening",
-          "price_pct": -11.75,
-          "demand_pressure": 10.2273,
-          "supply_saturation": 1.0365
         }
       },
       "edge": true,
@@ -4570,17 +4517,17 @@
       "image_small": "https://images.pokemontcg.io/zsv10pt5/143.png",
       "image_large": "https://images.pokemontcg.io/zsv10pt5/143_hires.png",
       "market_price": 11.09,
-      "expected_price": 7.8494,
-      "raw_diff": -3.24,
-      "residual_pct": 0.41284,
+      "expected_price": 7.8426,
+      "raw_diff": -3.25,
+      "residual_pct": 0.414065,
       "iq_score": 67.37,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 2.4242,
+        "demand_pressure": 1.227,
         "supply_saturation": 0.992,
         "active_listings": 161,
-        "sold_7d": 4.0,
-        "new_7d": 6.0,
+        "sold_7d": 2.0,
+        "new_7d": 2.0,
         "status": "ok",
         "basis": {
           "days": 174,
@@ -4600,13 +4547,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 2%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 1%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 2.4242,
+          "demand_pressure": 1.227,
           "supply_saturation": 0.992
         }
       },
@@ -4623,17 +4570,17 @@
       "image_small": "https://images.pokemontcg.io/sv3pt5/188.png",
       "image_large": "https://images.pokemontcg.io/sv3pt5/188_hires.png",
       "market_price": 8.1,
-      "expected_price": 4.8963,
-      "raw_diff": -3.2,
-      "residual_pct": 0.654322,
+      "expected_price": 4.9127,
+      "raw_diff": -3.19,
+      "residual_pct": 0.648801,
       "iq_score": 63.77,
       "cluster": "Pok\u00e9mon \u00b7 Ultra Rare",
       "dynamics": {
-        "demand_pressure": 7.362,
+        "demand_pressure": 3.8217,
         "supply_saturation": 0.9878,
         "active_listings": 151,
-        "sold_7d": 12.0,
-        "new_7d": 20.0,
+        "sold_7d": 6.0,
+        "new_7d": 9.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -4653,13 +4600,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 7%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 4%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 7.362,
+          "demand_pressure": 3.8217,
           "supply_saturation": 0.9878
         }
       },
@@ -4676,17 +4623,17 @@
       "image_small": "https://images.pokemontcg.io/sv4pt5/154.png",
       "image_large": "https://images.pokemontcg.io/sv4pt5/154_hires.png",
       "market_price": 8.24,
-      "expected_price": 5.1821,
+      "expected_price": 5.1818,
       "raw_diff": -3.06,
-      "residual_pct": 0.590095,
+      "residual_pct": 0.59017,
       "iq_score": 61.08,
       "cluster": "Pok\u00e9mon \u00b7 Shiny Rare",
       "dynamics": {
-        "demand_pressure": 4.0936,
+        "demand_pressure": 2.9586,
         "supply_saturation": 0.9946,
         "active_listings": 164,
-        "sold_7d": 7.0,
-        "new_7d": 14.0,
+        "sold_7d": 5.0,
+        "new_7d": 11.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -4706,13 +4653,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 4%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 3%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 4.0936,
+          "demand_pressure": 2.9586,
           "supply_saturation": 0.9946
         }
       },
@@ -4729,17 +4676,17 @@
       "image_small": "https://images.scrydex.com/pokemon/me2pt5-232/small",
       "image_large": "https://images.scrydex.com/pokemon/me2pt5-232/large",
       "market_price": 7.8,
-      "expected_price": 4.8603,
+      "expected_price": 4.8558,
       "raw_diff": -2.94,
-      "residual_pct": 0.60483,
+      "residual_pct": 0.60631,
       "iq_score": 61.97,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 9.0909,
+        "demand_pressure": 5.7592,
         "supply_saturation": 1.0357,
         "active_listings": 180,
-        "sold_7d": 18.0,
-        "new_7d": 53.0,
+        "sold_7d": 11.0,
+        "new_7d": 41.0,
         "status": "ok",
         "basis": {
           "days": 166,
@@ -4759,13 +4706,13 @@
       "signal": {
         "label": "Cooling \u2014 price and demand sliding",
         "tone": "cold",
-        "detail": "price -6.0% (7d) \u00b7 sell-through 9% \u00b7 supply \u00d71.04",
+        "detail": "price -6.0% (7d) \u00b7 sell-through 6% \u00b7 supply \u00d71.04",
         "confidence": "full",
         "basis": {
           "price_state": "down",
           "market_state": "loosening",
           "price_pct": -6.02,
-          "demand_pressure": 9.0909,
+          "demand_pressure": 5.7592,
           "supply_saturation": 1.0357
         }
       },
@@ -4782,9 +4729,9 @@
       "image_small": "https://images.pokemontcg.io/sv4pt5/115.png",
       "image_large": "https://images.pokemontcg.io/sv4pt5/115_hires.png",
       "market_price": 7.22,
-      "expected_price": 4.2907,
+      "expected_price": 4.2908,
       "raw_diff": -2.93,
-      "residual_pct": 0.682708,
+      "residual_pct": 0.682655,
       "iq_score": 57.8,
       "cluster": "Pok\u00e9mon \u00b7 Shiny Rare",
       "dynamics": {
@@ -4792,7 +4739,7 @@
         "supply_saturation": 0.9537,
         "active_listings": 137,
         "sold_7d": 6.0,
-        "new_7d": 5.0,
+        "new_7d": 4.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -4841,11 +4788,11 @@
       "iq_score": 73.85,
       "cluster": "Trainer \u00b7 Hyper Rare",
       "dynamics": {
-        "demand_pressure": 3.3333,
+        "demand_pressure": 1.6949,
         "supply_saturation": 1.0028,
         "active_listings": 174,
-        "sold_7d": 6.0,
-        "new_7d": 9.0,
+        "sold_7d": 3.0,
+        "new_7d": 4.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -4865,67 +4812,14 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 3%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 2%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 3.3333,
+          "demand_pressure": 1.6949,
           "supply_saturation": 1.0028
-        }
-      },
-      "edge": true,
-      "edge_reason": null
-    },
-    {
-      "id": "sv3pt5-187",
-      "name": "Wigglytuff ex",
-      "set_name": "151",
-      "set_id": "sv3pt5",
-      "rarity": "Ultra Rare",
-      "number": "187",
-      "image_small": "https://images.pokemontcg.io/sv3pt5/187.png",
-      "image_large": "https://images.pokemontcg.io/sv3pt5/187_hires.png",
-      "market_price": 7.19,
-      "expected_price": 4.2741,
-      "raw_diff": -2.92,
-      "residual_pct": 0.682242,
-      "iq_score": 61.89,
-      "cluster": "Pok\u00e9mon \u00b7 Ultra Rare",
-      "dynamics": {
-        "demand_pressure": 5.1282,
-        "supply_saturation": 1.0129,
-        "active_listings": 185,
-        "sold_7d": 10.0,
-        "new_7d": 29.0,
-        "status": "ok",
-        "basis": {
-          "days": 175,
-          "short_window": 7,
-          "long_window": 30,
-          "short_active_avg": 177.2857,
-          "long_active_avg": 175.0333
-        }
-      },
-      "price_move": {
-        "pct": 0.0,
-        "days": 7,
-        "from_price": 7.19,
-        "to_price": 7.19,
-        "n": 176
-      },
-      "signal": {
-        "label": "Quiet \u2014 no recent divergence",
-        "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 5%",
-        "confidence": "full",
-        "basis": {
-          "price_state": "flat",
-          "market_state": "steady",
-          "price_pct": 0.0,
-          "demand_pressure": 5.1282,
-          "supply_saturation": 1.0129
         }
       },
       "edge": true,
@@ -4941,17 +4835,17 @@
       "image_small": "https://images.pokemontcg.io/sv7/154.png",
       "image_large": "https://images.pokemontcg.io/sv7/154_hires.png",
       "market_price": 12.66,
-      "expected_price": 9.7528,
+      "expected_price": 9.7502,
       "raw_diff": -2.91,
-      "residual_pct": 0.298094,
+      "residual_pct": 0.298436,
       "iq_score": 58.1,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 2.5478,
+        "demand_pressure": 1.2903,
         "supply_saturation": 0.9858,
         "active_listings": 153,
-        "sold_7d": 4.0,
-        "new_7d": 7.0,
+        "sold_7d": 2.0,
+        "new_7d": 4.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -4971,14 +4865,67 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 3%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 1%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 2.5478,
+          "demand_pressure": 1.2903,
           "supply_saturation": 0.9858
+        }
+      },
+      "edge": true,
+      "edge_reason": null
+    },
+    {
+      "id": "sv3pt5-187",
+      "name": "Wigglytuff ex",
+      "set_name": "151",
+      "set_id": "sv3pt5",
+      "rarity": "Ultra Rare",
+      "number": "187",
+      "image_small": "https://images.pokemontcg.io/sv3pt5/187.png",
+      "image_large": "https://images.pokemontcg.io/sv3pt5/187_hires.png",
+      "market_price": 7.19,
+      "expected_price": 4.2878,
+      "raw_diff": -2.9,
+      "residual_pct": 0.676858,
+      "iq_score": 61.89,
+      "cluster": "Pok\u00e9mon \u00b7 Ultra Rare",
+      "dynamics": {
+        "demand_pressure": 1.0695,
+        "supply_saturation": 1.0129,
+        "active_listings": 185,
+        "sold_7d": 2.0,
+        "new_7d": 16.0,
+        "status": "ok",
+        "basis": {
+          "days": 175,
+          "short_window": 7,
+          "long_window": 30,
+          "short_active_avg": 177.2857,
+          "long_active_avg": 175.0333
+        }
+      },
+      "price_move": {
+        "pct": 0.0,
+        "days": 7,
+        "from_price": 7.19,
+        "to_price": 7.19,
+        "n": 176
+      },
+      "signal": {
+        "label": "Quiet \u2014 no recent divergence",
+        "tone": "neutral",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 1%",
+        "confidence": "full",
+        "basis": {
+          "price_state": "flat",
+          "market_state": "steady",
+          "price_pct": 0.0,
+          "demand_pressure": 1.0695,
+          "supply_saturation": 1.0129
         }
       },
       "edge": true,
@@ -5000,11 +4947,11 @@
       "iq_score": 75.85,
       "cluster": "Pok\u00e9mon \u00b7 Hyper Rare",
       "dynamics": {
-        "demand_pressure": 1.8987,
+        "demand_pressure": 1.2739,
         "supply_saturation": 0.9878,
         "active_listings": 155,
-        "sold_7d": 3.0,
-        "new_7d": 3.0,
+        "sold_7d": 2.0,
+        "new_7d": 2.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -5024,13 +4971,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 2%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 1%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 1.8987,
+          "demand_pressure": 1.2739,
           "supply_saturation": 0.9878
         }
       },
@@ -5047,17 +4994,17 @@
       "image_small": "https://images.pokemontcg.io/me1/146.png",
       "image_large": "https://images.pokemontcg.io/me1/146_hires.png",
       "market_price": 9.72,
-      "expected_price": 6.9585,
-      "raw_diff": -2.76,
-      "residual_pct": 0.396857,
+      "expected_price": 6.952,
+      "raw_diff": -2.77,
+      "residual_pct": 0.398164,
       "iq_score": 66.99,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 14.9068,
+        "demand_pressure": 11.039,
         "supply_saturation": 0.9855,
         "active_listings": 137,
-        "sold_7d": 24.0,
-        "new_7d": 37.0,
+        "sold_7d": 17.0,
+        "new_7d": 26.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -5077,13 +5024,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 15%",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 11%",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 14.9068,
+          "demand_pressure": 11.039,
           "supply_saturation": 0.9855
         }
       },
@@ -5102,7 +5049,7 @@
       "market_price": 7.33,
       "expected_price": 4.6083,
       "raw_diff": -2.72,
-      "residual_pct": 0.590597,
+      "residual_pct": 0.590595,
       "iq_score": 59.04,
       "cluster": "Pok\u00e9mon \u00b7 Shiny Rare",
       "dynamics": {
@@ -5144,6 +5091,59 @@
       "edge_reason": null
     },
     {
+      "id": "sv8-212",
+      "name": "Slakoth",
+      "set_name": "Surging Sparks",
+      "set_id": "sv8",
+      "rarity": "Illustration Rare",
+      "number": "212",
+      "image_small": "https://images.pokemontcg.io/sv8/212.png",
+      "image_large": "https://images.pokemontcg.io/sv8/212_hires.png",
+      "market_price": 11.49,
+      "expected_price": 8.7712,
+      "raw_diff": -2.72,
+      "residual_pct": 0.309968,
+      "iq_score": 57.33,
+      "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
+      "dynamics": {
+        "demand_pressure": 3.0675,
+        "supply_saturation": 0.968,
+        "active_listings": 158,
+        "sold_7d": 5.0,
+        "new_7d": 12.0,
+        "status": "ok",
+        "basis": {
+          "days": 175,
+          "short_window": 7,
+          "long_window": 30,
+          "short_active_avg": 150.4286,
+          "long_active_avg": 155.4
+        }
+      },
+      "price_move": {
+        "pct": 0.0,
+        "days": 7,
+        "from_price": 11.49,
+        "to_price": 11.49,
+        "n": 176
+      },
+      "signal": {
+        "label": "Demand building",
+        "tone": "warm",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 3% \u00b7 supply \u00d70.97",
+        "confidence": "full",
+        "basis": {
+          "price_state": "flat",
+          "market_state": "tightening",
+          "price_pct": 0.0,
+          "demand_pressure": 3.0675,
+          "supply_saturation": 0.968
+        }
+      },
+      "edge": true,
+      "edge_reason": null
+    },
+    {
       "id": "sv4pt5-166",
       "name": "Tinkatuff",
       "set_name": "Paldean Fates",
@@ -5153,9 +5153,9 @@
       "image_small": "https://images.pokemontcg.io/sv4pt5/166.png",
       "image_large": "https://images.pokemontcg.io/sv4pt5/166_hires.png",
       "market_price": 6.68,
-      "expected_price": 3.9624,
+      "expected_price": 3.9627,
       "raw_diff": -2.72,
-      "residual_pct": 0.685828,
+      "residual_pct": 0.685719,
       "iq_score": 56.41,
       "cluster": "Pok\u00e9mon \u00b7 Shiny Rare",
       "dynamics": {
@@ -5163,7 +5163,7 @@
         "supply_saturation": 1.016,
         "active_listings": 109,
         "sold_7d": 5.0,
-        "new_7d": 9.0,
+        "new_7d": 8.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -5197,59 +5197,6 @@
       "edge_reason": null
     },
     {
-      "id": "sv8-212",
-      "name": "Slakoth",
-      "set_name": "Surging Sparks",
-      "set_id": "sv8",
-      "rarity": "Illustration Rare",
-      "number": "212",
-      "image_small": "https://images.pokemontcg.io/sv8/212.png",
-      "image_large": "https://images.pokemontcg.io/sv8/212_hires.png",
-      "market_price": 11.49,
-      "expected_price": 8.7739,
-      "raw_diff": -2.72,
-      "residual_pct": 0.309563,
-      "iq_score": 57.33,
-      "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
-      "dynamics": {
-        "demand_pressure": 4.2424,
-        "supply_saturation": 0.968,
-        "active_listings": 158,
-        "sold_7d": 7.0,
-        "new_7d": 16.0,
-        "status": "ok",
-        "basis": {
-          "days": 175,
-          "short_window": 7,
-          "long_window": 30,
-          "short_active_avg": 150.4286,
-          "long_active_avg": 155.4
-        }
-      },
-      "price_move": {
-        "pct": 0.0,
-        "days": 7,
-        "from_price": 11.49,
-        "to_price": 11.49,
-        "n": 176
-      },
-      "signal": {
-        "label": "Demand building",
-        "tone": "warm",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 4% \u00b7 supply \u00d70.97",
-        "confidence": "full",
-        "basis": {
-          "price_state": "flat",
-          "market_state": "tightening",
-          "price_pct": 0.0,
-          "demand_pressure": 4.2424,
-          "supply_saturation": 0.968
-        }
-      },
-      "edge": true,
-      "edge_reason": null
-    },
-    {
       "id": "sv6pt5-76",
       "name": "Cufant",
       "set_name": "Shrouded Fable",
@@ -5259,9 +5206,9 @@
       "image_small": "https://images.pokemontcg.io/sv6pt5/76.png",
       "image_large": "https://images.pokemontcg.io/sv6pt5/76_hires.png",
       "market_price": 15.03,
-      "expected_price": 12.347,
-      "raw_diff": -2.68,
-      "residual_pct": 0.217298,
+      "expected_price": 12.3423,
+      "raw_diff": -2.69,
+      "residual_pct": 0.21776,
       "iq_score": 62.0,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
@@ -5301,6 +5248,59 @@
       },
       "edge": true,
       "edge_reason": null
+    },
+    {
+      "id": "sv4pt5-94",
+      "name": "Vileplume",
+      "set_name": "Paldean Fates",
+      "set_id": "sv4pt5",
+      "rarity": "Shiny Rare",
+      "number": "94",
+      "image_small": "https://images.pokemontcg.io/sv4pt5/94.png",
+      "image_large": "https://images.pokemontcg.io/sv4pt5/94_hires.png",
+      "market_price": 7.99,
+      "expected_price": 5.3428,
+      "raw_diff": -2.65,
+      "residual_pct": 0.495469,
+      "iq_score": 61.61,
+      "cluster": "Pok\u00e9mon \u00b7 Shiny Rare",
+      "dynamics": {
+        "demand_pressure": 2.381,
+        "supply_saturation": 2.1818,
+        "active_listings": 41,
+        "sold_7d": 1.0,
+        "new_7d": 31.0,
+        "status": "ok",
+        "basis": {
+          "days": 175,
+          "short_window": 7,
+          "long_window": 30,
+          "short_active_avg": 36.0,
+          "long_active_avg": 16.5
+        }
+      },
+      "price_move": {
+        "pct": 0.0,
+        "days": 7,
+        "from_price": 7.99,
+        "to_price": 7.99,
+        "n": 176
+      },
+      "signal": {
+        "label": "Supply building",
+        "tone": "cool",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 2% \u00b7 supply \u00d72.18",
+        "confidence": "full",
+        "basis": {
+          "price_state": "flat",
+          "market_state": "loosening",
+          "price_pct": 0.0,
+          "demand_pressure": 2.381,
+          "supply_saturation": 2.1818
+        }
+      },
+      "edge": true,
+      "edge_reason": null
     }
   ],
   "movers": [
@@ -5314,9 +5314,9 @@
       "image_small": "https://images.pokemontcg.io/sv4pt5/93.png",
       "image_large": "https://images.pokemontcg.io/sv4pt5/93_hires.png",
       "market_price": 5.0,
-      "expected_price": 5.3431,
+      "expected_price": 5.3428,
       "raw_diff": 0.34,
-      "residual_pct": -0.064218,
+      "residual_pct": -0.064162,
       "iq_score": 61.61,
       "cluster": "Pok\u00e9mon \u00b7 Shiny Rare",
       "dynamics": {
@@ -5369,9 +5369,9 @@
       "image_small": "https://images.pokemontcg.io/sv4pt5/96.png",
       "image_large": "https://images.pokemontcg.io/sv4pt5/96_hires.png",
       "market_price": 4.34,
-      "expected_price": 2.8851,
+      "expected_price": 2.8856,
       "raw_diff": -1.45,
-      "residual_pct": 0.504296,
+      "residual_pct": 0.504,
       "iq_score": 50.9,
       "cluster": "Pok\u00e9mon \u00b7 Shiny Rare",
       "dynamics": {
@@ -5424,17 +5424,17 @@
       "image_small": "https://images.pokemontcg.io/sv4pt5/94.png",
       "image_large": "https://images.pokemontcg.io/sv4pt5/94_hires.png",
       "market_price": 7.99,
-      "expected_price": 5.3431,
+      "expected_price": 5.3428,
       "raw_diff": -2.65,
-      "residual_pct": 0.49538,
+      "residual_pct": 0.495469,
       "iq_score": 61.61,
       "cluster": "Pok\u00e9mon \u00b7 Shiny Rare",
       "dynamics": {
-        "demand_pressure": 4.6512,
+        "demand_pressure": 2.381,
         "supply_saturation": 2.1818,
         "active_listings": 41,
-        "sold_7d": 2.0,
-        "new_7d": 32.0,
+        "sold_7d": 1.0,
+        "new_7d": 31.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -5454,13 +5454,13 @@
       "signal": {
         "label": "Supply building",
         "tone": "cool",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 5% \u00b7 supply \u00d72.18",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 2% \u00b7 supply \u00d72.18",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "loosening",
           "price_pct": 0.0,
-          "demand_pressure": 4.6512,
+          "demand_pressure": 2.381,
           "supply_saturation": 2.1818
         }
       },
@@ -5479,9 +5479,9 @@
       "image_small": "https://images.pokemontcg.io/sv6pt5/73.png",
       "image_large": "https://images.pokemontcg.io/sv6pt5/73_hires.png",
       "market_price": 10.86,
-      "expected_price": 14.194,
+      "expected_price": 14.1867,
       "raw_diff": 3.33,
-      "residual_pct": -0.234889,
+      "residual_pct": -0.234496,
       "iq_score": 66.33,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
@@ -5534,17 +5534,17 @@
       "image_small": "https://images.pokemontcg.io/sv4pt5/99.png",
       "image_large": "https://images.pokemontcg.io/sv4pt5/99_hires.png",
       "market_price": 2.35,
-      "expected_price": 5.1821,
+      "expected_price": 5.1818,
       "raw_diff": 2.83,
-      "residual_pct": -0.546514,
+      "residual_pct": -0.546493,
       "iq_score": 61.08,
       "cluster": "Pok\u00e9mon \u00b7 Shiny Rare",
       "dynamics": {
-        "demand_pressure": 47.4359,
+        "demand_pressure": 46.7532,
         "supply_saturation": 0.358,
         "active_listings": 41,
-        "sold_7d": 37.0,
-        "new_7d": 4.0,
+        "sold_7d": 36.0,
+        "new_7d": 2.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -5570,7 +5570,7 @@
           "price_state": "flat",
           "market_state": "tightening",
           "price_pct": 0.0,
-          "demand_pressure": 47.4359,
+          "demand_pressure": 46.7532,
           "supply_saturation": 0.358
         }
       },
@@ -5589,17 +5589,17 @@
       "image_small": "https://images.pokemontcg.io/sv6pt5/80.png",
       "image_large": "https://images.pokemontcg.io/sv6pt5/80_hires.png",
       "market_price": 3.8,
-      "expected_price": 3.3562,
-      "raw_diff": -0.44,
-      "residual_pct": 0.132222,
+      "expected_price": 3.3549,
+      "raw_diff": -0.45,
+      "residual_pct": 0.132666,
       "iq_score": 56.75,
       "cluster": "Pok\u00e9mon \u00b7 Ultra Rare",
       "dynamics": {
-        "demand_pressure": 65.0794,
+        "demand_pressure": 64.5161,
         "supply_saturation": 0.3621,
         "active_listings": 22,
-        "sold_7d": 41.0,
-        "new_7d": 12.0,
+        "sold_7d": 40.0,
+        "new_7d": 11.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -5625,7 +5625,7 @@
           "price_state": "flat",
           "market_state": "tightening",
           "price_pct": 0.0,
-          "demand_pressure": 65.0794,
+          "demand_pressure": 64.5161,
           "supply_saturation": 0.3621
         }
       },
@@ -5644,17 +5644,17 @@
       "image_small": "https://images.pokemontcg.io/sv6pt5/82.png",
       "image_large": "https://images.pokemontcg.io/sv6pt5/82_hires.png",
       "market_price": 2.28,
-      "expected_price": 3.1753,
-      "raw_diff": 0.9,
-      "residual_pct": -0.281947,
+      "expected_price": 3.1738,
+      "raw_diff": 0.89,
+      "residual_pct": -0.281625,
       "iq_score": 55.99,
       "cluster": "Pok\u00e9mon \u00b7 Ultra Rare",
       "dynamics": {
-        "demand_pressure": 53.3333,
+        "demand_pressure": 52.809,
         "supply_saturation": 0.413,
         "active_listings": 42,
-        "sold_7d": 48.0,
-        "new_7d": 5.0,
+        "sold_7d": 47.0,
+        "new_7d": 3.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -5680,7 +5680,7 @@
           "price_state": "flat",
           "market_state": "tightening",
           "price_pct": 0.0,
-          "demand_pressure": 53.3333,
+          "demand_pressure": 52.809,
           "supply_saturation": 0.413
         }
       },
@@ -5699,9 +5699,9 @@
       "image_small": "https://images.pokemontcg.io/sv6pt5/76.png",
       "image_large": "https://images.pokemontcg.io/sv6pt5/76_hires.png",
       "market_price": 15.03,
-      "expected_price": 12.347,
-      "raw_diff": -2.68,
-      "residual_pct": 0.217298,
+      "expected_price": 12.3423,
+      "raw_diff": -2.69,
+      "residual_pct": 0.21776,
       "iq_score": 62.0,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
@@ -5754,17 +5754,17 @@
       "image_small": "https://images.pokemontcg.io/sv6pt5/83.png",
       "image_large": "https://images.pokemontcg.io/sv6pt5/83_hires.png",
       "market_price": 2.47,
-      "expected_price": 3.1753,
-      "raw_diff": 0.71,
-      "residual_pct": -0.222109,
+      "expected_price": 3.1738,
+      "raw_diff": 0.7,
+      "residual_pct": -0.221761,
       "iq_score": 55.99,
       "cluster": "Pok\u00e9mon \u00b7 Ultra Rare",
       "dynamics": {
-        "demand_pressure": 44.8276,
+        "demand_pressure": 43.8596,
         "supply_saturation": 0.4447,
         "active_listings": 32,
-        "sold_7d": 26.0,
-        "new_7d": 5.0,
+        "sold_7d": 25.0,
+        "new_7d": 3.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -5784,13 +5784,13 @@
       "signal": {
         "label": "Demand building",
         "tone": "warm",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 45% \u00b7 supply \u00d70.44",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 44% \u00b7 supply \u00d70.44",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "tightening",
           "price_pct": 0.0,
-          "demand_pressure": 44.8276,
+          "demand_pressure": 43.8596,
           "supply_saturation": 0.4447
         }
       },
@@ -5809,9 +5809,9 @@
       "image_small": "https://images.pokemontcg.io/zsv10pt5/99.png",
       "image_large": "https://images.pokemontcg.io/zsv10pt5/99_hires.png",
       "market_price": 11.51,
-      "expected_price": 7.106,
-      "raw_diff": -4.4,
-      "residual_pct": 0.619747,
+      "expected_price": 7.1006,
+      "raw_diff": -4.41,
+      "residual_pct": 0.620995,
       "iq_score": 64.29,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
@@ -5864,17 +5864,17 @@
       "image_small": "https://images.pokemontcg.io/sv4pt5/97.png",
       "image_large": "https://images.pokemontcg.io/sv4pt5/97_hires.png",
       "market_price": 2.87,
-      "expected_price": 2.8851,
+      "expected_price": 2.8856,
       "raw_diff": 0.02,
-      "residual_pct": -0.005223,
+      "residual_pct": -0.005419,
       "iq_score": 50.9,
       "cluster": "Pok\u00e9mon \u00b7 Shiny Rare",
       "dynamics": {
-        "demand_pressure": 45.4545,
+        "demand_pressure": 44.8276,
         "supply_saturation": 0.4808,
         "active_listings": 48,
-        "sold_7d": 40.0,
-        "new_7d": 5.0,
+        "sold_7d": 39.0,
+        "new_7d": 4.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -5900,7 +5900,7 @@
           "price_state": "flat",
           "market_state": "tightening",
           "price_pct": 0.0,
-          "demand_pressure": 45.4545,
+          "demand_pressure": 44.8276,
           "supply_saturation": 0.4808
         }
       },
@@ -5919,9 +5919,9 @@
       "image_small": "https://images.pokemontcg.io/sv6pt5/65.png",
       "image_large": "https://images.pokemontcg.io/sv6pt5/65_hires.png",
       "market_price": 11.6,
-      "expected_price": 10.5579,
+      "expected_price": 10.5555,
       "raw_diff": -1.04,
-      "residual_pct": 0.098706,
+      "residual_pct": 0.098958,
       "iq_score": 57.14,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
@@ -5974,9 +5974,9 @@
       "image_small": "https://images.pokemontcg.io/zsv10pt5/93.png",
       "image_large": "https://images.pokemontcg.io/zsv10pt5/93_hires.png",
       "market_price": 6.65,
-      "expected_price": 7.106,
-      "raw_diff": 0.46,
-      "residual_pct": -0.064178,
+      "expected_price": 7.1006,
+      "raw_diff": 0.45,
+      "residual_pct": -0.063456,
       "iq_score": 64.29,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
@@ -6029,9 +6029,9 @@
       "image_small": "https://images.pokemontcg.io/sv6pt5/91.png",
       "image_large": "https://images.pokemontcg.io/sv6pt5/91_hires.png",
       "market_price": 16.25,
-      "expected_price": 41.5846,
-      "raw_diff": 25.33,
-      "residual_pct": -0.60923,
+      "expected_price": 41.5931,
+      "raw_diff": 25.34,
+      "residual_pct": -0.60931,
       "iq_score": 71.81,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
@@ -6084,9 +6084,9 @@
       "image_small": "https://images.pokemontcg.io/zsv10pt5/90.png",
       "image_large": "https://images.pokemontcg.io/zsv10pt5/90_hires.png",
       "market_price": 9.36,
-      "expected_price": 5.4512,
+      "expected_price": 5.4484,
       "raw_diff": -3.91,
-      "residual_pct": 0.71704,
+      "residual_pct": 0.717925,
       "iq_score": 56.06,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
@@ -6139,17 +6139,17 @@
       "image_small": "https://images.scrydex.com/pokemon/me2pt5-295/small",
       "image_large": "https://images.scrydex.com/pokemon/me2pt5-295/large",
       "market_price": 116.23,
-      "expected_price": 180.4329,
-      "raw_diff": 64.2,
-      "residual_pct": -0.355827,
+      "expected_price": 179.8675,
+      "raw_diff": 63.64,
+      "residual_pct": -0.353802,
       "iq_score": 85.83,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 22.9885,
+        "demand_pressure": 19.2771,
         "supply_saturation": 0.7996,
         "active_listings": 67,
-        "sold_7d": 20.0,
-        "new_7d": 22.0,
+        "sold_7d": 16.0,
+        "new_7d": 16.0,
         "status": "ok",
         "basis": {
           "days": 167,
@@ -6169,13 +6169,13 @@
       "signal": {
         "label": "Demand building",
         "tone": "warm",
-        "detail": "price -1.9% (7d) \u00b7 sell-through 23% \u00b7 supply \u00d70.80",
+        "detail": "price -1.9% (7d) \u00b7 sell-through 19% \u00b7 supply \u00d70.80",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "tightening",
           "price_pct": -1.9,
-          "demand_pressure": 22.9885,
+          "demand_pressure": 19.2771,
           "supply_saturation": 0.7996
         }
       },
@@ -6194,17 +6194,17 @@
       "image_small": "https://images.scrydex.com/pokemon/me2pt5-294/small",
       "image_large": "https://images.scrydex.com/pokemon/me2pt5-294/large",
       "market_price": 198.23,
-      "expected_price": 238.1144,
-      "raw_diff": 39.88,
-      "residual_pct": -0.167501,
+      "expected_price": 237.363,
+      "raw_diff": 39.13,
+      "residual_pct": -0.164866,
       "iq_score": 87.95,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 18.75,
+        "demand_pressure": 17.4603,
         "supply_saturation": 0.822,
         "active_listings": 52,
-        "sold_7d": 12.0,
-        "new_7d": 28.0,
+        "sold_7d": 11.0,
+        "new_7d": 26.0,
         "status": "ok",
         "basis": {
           "days": 167,
@@ -6224,13 +6224,13 @@
       "signal": {
         "label": "Demand building",
         "tone": "warm",
-        "detail": "price -1.8% (7d) \u00b7 sell-through 19% \u00b7 supply \u00d70.82",
+        "detail": "price -1.8% (7d) \u00b7 sell-through 17% \u00b7 supply \u00d70.82",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "tightening",
           "price_pct": -1.84,
-          "demand_pressure": 18.75,
+          "demand_pressure": 17.4603,
           "supply_saturation": 0.822
         }
       },
@@ -6249,17 +6249,17 @@
       "image_small": "https://images.pokemontcg.io/me1/188.png",
       "image_large": "https://images.pokemontcg.io/me1/188_hires.png",
       "market_price": 225.54,
-      "expected_price": 157.5129,
-      "raw_diff": -68.03,
-      "residual_pct": 0.431883,
+      "expected_price": 157.0863,
+      "raw_diff": -68.45,
+      "residual_pct": 0.435772,
       "iq_score": 85.49,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 30.1205,
+        "demand_pressure": 29.2683,
         "supply_saturation": 0.847,
         "active_listings": 58,
-        "sold_7d": 25.0,
-        "new_7d": 37.0,
+        "sold_7d": 24.0,
+        "new_7d": 35.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -6279,13 +6279,13 @@
       "signal": {
         "label": "Demand building",
         "tone": "warm",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 30% \u00b7 supply \u00d70.85",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 29% \u00b7 supply \u00d70.85",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "tightening",
           "price_pct": 0.0,
-          "demand_pressure": 30.1205,
+          "demand_pressure": 29.2683,
           "supply_saturation": 0.847
         }
       },
@@ -6304,17 +6304,17 @@
       "image_small": "https://images.pokemontcg.io/sv5/168.png",
       "image_large": "https://images.pokemontcg.io/sv5/168_hires.png",
       "market_price": 18.05,
-      "expected_price": 22.6724,
-      "raw_diff": 4.62,
-      "residual_pct": -0.203876,
+      "expected_price": 22.6584,
+      "raw_diff": 4.61,
+      "residual_pct": -0.203387,
       "iq_score": 74.63,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 8.6614,
+        "demand_pressure": 7.9365,
         "supply_saturation": 0.8477,
         "active_listings": 116,
-        "sold_7d": 11.0,
-        "new_7d": 14.0,
+        "sold_7d": 10.0,
+        "new_7d": 12.0,
         "status": "ok",
         "basis": {
           "days": 176,
@@ -6334,13 +6334,13 @@
       "signal": {
         "label": "Demand building",
         "tone": "warm",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 9% \u00b7 supply \u00d70.85",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 8% \u00b7 supply \u00d70.85",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "tightening",
           "price_pct": 0.0,
-          "demand_pressure": 8.6614,
+          "demand_pressure": 7.9365,
           "supply_saturation": 0.8477
         }
       },
@@ -6359,17 +6359,17 @@
       "image_small": "https://images.pokemontcg.io/me1/187.png",
       "image_large": "https://images.pokemontcg.io/me1/187_hires.png",
       "market_price": 167.44,
-      "expected_price": 138.7639,
-      "raw_diff": -28.68,
-      "residual_pct": 0.206654,
+      "expected_price": 138.3895,
+      "raw_diff": -29.05,
+      "residual_pct": 0.209919,
       "iq_score": 84.52,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 29.4118,
+        "demand_pressure": 27.2727,
         "supply_saturation": 0.8975,
         "active_listings": 48,
-        "sold_7d": 20.0,
-        "new_7d": 23.0,
+        "sold_7d": 18.0,
+        "new_7d": 20.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -6389,13 +6389,13 @@
       "signal": {
         "label": "Demand building",
         "tone": "warm",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 29% \u00b7 supply \u00d70.90",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 27% \u00b7 supply \u00d70.90",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "tightening",
           "price_pct": 0.0,
-          "demand_pressure": 29.4118,
+          "demand_pressure": 27.2727,
           "supply_saturation": 0.8975
         }
       },
@@ -6414,17 +6414,17 @@
       "image_small": "https://images.pokemontcg.io/sv9/161.png",
       "image_large": "https://images.pokemontcg.io/sv9/161_hires.png",
       "market_price": 15.1,
-      "expected_price": 10.4925,
-      "raw_diff": -4.61,
-      "residual_pct": 0.439119,
+      "expected_price": 10.4836,
+      "raw_diff": -4.62,
+      "residual_pct": 0.440343,
       "iq_score": 70.68,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 5.5215,
+        "demand_pressure": 2.5316,
         "supply_saturation": 1.0965,
         "active_listings": 154,
-        "sold_7d": 9.0,
-        "new_7d": 18.0,
+        "sold_7d": 4.0,
+        "new_7d": 10.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -6444,13 +6444,13 @@
       "signal": {
         "label": "Supply building",
         "tone": "cool",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 6% \u00b7 supply \u00d71.10",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 3% \u00b7 supply \u00d71.10",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "loosening",
           "price_pct": 0.0,
-          "demand_pressure": 5.5215,
+          "demand_pressure": 2.5316,
           "supply_saturation": 1.0965
         }
       },
@@ -6469,17 +6469,17 @@
       "image_small": "https://images.pokemontcg.io/sv7/30.png",
       "image_large": "https://images.pokemontcg.io/sv7/30_hires.png",
       "market_price": 2.22,
-      "expected_price": 1.5617,
-      "raw_diff": -0.66,
-      "residual_pct": 0.421565,
+      "expected_price": 1.5534,
+      "raw_diff": -0.67,
+      "residual_pct": 0.429148,
       "iq_score": 63.37,
       "cluster": "Pok\u00e9mon \u00b7 Double Rare",
       "dynamics": {
-        "demand_pressure": 5.5556,
+        "demand_pressure": 3.4091,
         "supply_saturation": 0.9054,
         "active_listings": 85,
-        "sold_7d": 5.0,
-        "new_7d": 6.0,
+        "sold_7d": 3.0,
+        "new_7d": 3.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -6499,13 +6499,13 @@
       "signal": {
         "label": "Demand building",
         "tone": "warm",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 6% \u00b7 supply \u00d70.91",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 3% \u00b7 supply \u00d70.91",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "tightening",
           "price_pct": 0.0,
-          "demand_pressure": 5.5556,
+          "demand_pressure": 3.4091,
           "supply_saturation": 0.9054
         }
       },
@@ -6524,17 +6524,17 @@
       "image_small": "https://images.pokemontcg.io/sv3pt5/203.png",
       "image_large": "https://images.pokemontcg.io/sv3pt5/203_hires.png",
       "market_price": 16.64,
-      "expected_price": 19.8023,
+      "expected_price": 19.8007,
       "raw_diff": 3.16,
-      "residual_pct": -0.159692,
+      "residual_pct": -0.159627,
       "iq_score": 68.44,
       "cluster": "Trainer \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 2.454,
+        "demand_pressure": 0.0,
         "supply_saturation": 1.0925,
         "active_listings": 159,
-        "sold_7d": 4.0,
-        "new_7d": 22.0,
+        "sold_7d": 0.0,
+        "new_7d": 15.0,
         "status": "ok",
         "basis": {
           "days": 176,
@@ -6554,13 +6554,13 @@
       "signal": {
         "label": "Supply building",
         "tone": "cool",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 2% \u00b7 supply \u00d71.09",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 0% \u00b7 supply \u00d71.09",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "loosening",
           "price_pct": 0.0,
-          "demand_pressure": 2.454,
+          "demand_pressure": 0.0,
           "supply_saturation": 1.0925
         }
       },
@@ -6578,18 +6578,18 @@
       "number": "89",
       "image_small": "https://images.scrydex.com/pokemon/me4-89/small",
       "image_large": "https://images.scrydex.com/pokemon/me4-89/large",
-      "market_price": 2.68,
-      "expected_price": 3.7773,
-      "raw_diff": 1.1,
-      "residual_pct": -0.290501,
+      "market_price": 3.36,
+      "expected_price": 3.7736,
+      "raw_diff": 0.41,
+      "residual_pct": -0.109612,
       "iq_score": 60.57,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 14.9533,
+        "demand_pressure": 13.3333,
         "supply_saturation": 0.9088,
         "active_listings": 91,
-        "sold_7d": 16.0,
-        "new_7d": 13.0,
+        "sold_7d": 14.0,
+        "new_7d": 9.0,
         "status": "ok",
         "basis": {
           "days": 168,
@@ -6600,22 +6600,22 @@
         }
       },
       "price_move": {
-        "pct": -10.96,
+        "pct": 11.63,
         "days": 7,
         "from_price": 3.01,
-        "to_price": 2.68,
+        "to_price": 3.36,
         "n": 168
       },
       "signal": {
-        "label": "Opportunity \u2014 dipping with firm demand",
-        "tone": "opportunity",
-        "detail": "price -11.0% (7d) \u00b7 sell-through 15% \u00b7 supply \u00d70.91",
+        "label": "Heating up",
+        "tone": "hot",
+        "detail": "price +11.6% (7d) \u00b7 sell-through 13% \u00b7 supply \u00d70.91",
         "confidence": "full",
         "basis": {
-          "price_state": "down",
+          "price_state": "up",
           "market_state": "tightening",
-          "price_pct": -10.96,
-          "demand_pressure": 14.9533,
+          "price_pct": 11.63,
+          "demand_pressure": 13.3333,
           "supply_saturation": 0.9088
         }
       },
@@ -6634,9 +6634,9 @@
       "image_small": "https://images.pokemontcg.io/zsv10pt5/98.png",
       "image_large": "https://images.pokemontcg.io/zsv10pt5/98_hires.png",
       "market_price": 9.16,
-      "expected_price": 7.0373,
-      "raw_diff": -2.12,
-      "residual_pct": 0.301631,
+      "expected_price": 7.032,
+      "raw_diff": -2.13,
+      "residual_pct": 0.302622,
       "iq_score": 63.98,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
@@ -6689,17 +6689,17 @@
       "image_small": "https://images.scrydex.com/pokemon/me2pt5-281/small",
       "image_large": "https://images.scrydex.com/pokemon/me2pt5-281/large",
       "market_price": 175.41,
-      "expected_price": 196.0469,
-      "raw_diff": 20.64,
-      "residual_pct": -0.105265,
+      "expected_price": 195.7099,
+      "raw_diff": 20.3,
+      "residual_pct": -0.103725,
       "iq_score": 81.72,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 9.375,
+        "demand_pressure": 7.4468,
         "supply_saturation": 0.9175,
         "active_listings": 87,
-        "sold_7d": 9.0,
-        "new_7d": 11.0,
+        "sold_7d": 7.0,
+        "new_7d": 8.0,
         "status": "ok",
         "basis": {
           "days": 167,
@@ -6719,13 +6719,13 @@
       "signal": {
         "label": "Demand building",
         "tone": "warm",
-        "detail": "price -1.2% (7d) \u00b7 sell-through 9% \u00b7 supply \u00d70.92",
+        "detail": "price -1.2% (7d) \u00b7 sell-through 7% \u00b7 supply \u00d70.92",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "tightening",
           "price_pct": -1.16,
-          "demand_pressure": 9.375,
+          "demand_pressure": 7.4468,
           "supply_saturation": 0.9175
         }
       },
@@ -6750,11 +6750,11 @@
       "iq_score": 59.32,
       "cluster": "Pok\u00e9mon \u00b7 Hyper Rare",
       "dynamics": {
-        "demand_pressure": 7.9787,
+        "demand_pressure": 4.4199,
         "supply_saturation": 1.0758,
         "active_listings": 173,
-        "sold_7d": 15.0,
-        "new_7d": 50.0,
+        "sold_7d": 8.0,
+        "new_7d": 39.0,
         "status": "ok",
         "basis": {
           "days": 166,
@@ -6774,13 +6774,13 @@
       "signal": {
         "label": "Cooling \u2014 price and demand sliding",
         "tone": "cold",
-        "detail": "price -11.4% (7d) \u00b7 sell-through 8% \u00b7 supply \u00d71.08",
+        "detail": "price -11.4% (7d) \u00b7 sell-through 4% \u00b7 supply \u00d71.08",
         "confidence": "full",
         "basis": {
           "price_state": "down",
           "market_state": "loosening",
           "price_pct": -11.36,
-          "demand_pressure": 7.9787,
+          "demand_pressure": 4.4199,
           "supply_saturation": 1.0758
         }
       },
@@ -6799,17 +6799,17 @@
       "image_small": "https://images.scrydex.com/pokemon/me2pt5-277/small",
       "image_large": "https://images.scrydex.com/pokemon/me2pt5-277/large",
       "market_price": 194.92,
-      "expected_price": 246.5409,
-      "raw_diff": 51.62,
-      "residual_pct": -0.209381,
+      "expected_price": 246.1126,
+      "raw_diff": 51.19,
+      "residual_pct": -0.208005,
       "iq_score": 83.47,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 10.0,
+        "demand_pressure": 3.8835,
         "supply_saturation": 1.0754,
         "active_listings": 99,
-        "sold_7d": 11.0,
-        "new_7d": 32.0,
+        "sold_7d": 4.0,
+        "new_7d": 20.0,
         "status": "ok",
         "basis": {
           "days": 167,
@@ -6829,13 +6829,13 @@
       "signal": {
         "label": "Supply building",
         "tone": "cool",
-        "detail": "price +0.4% (7d) \u00b7 sell-through 10% \u00b7 supply \u00d71.08",
+        "detail": "price +0.4% (7d) \u00b7 sell-through 4% \u00b7 supply \u00d71.08",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "loosening",
           "price_pct": 0.41,
-          "demand_pressure": 10.0,
+          "demand_pressure": 3.8835,
           "supply_saturation": 1.0754
         }
       },
@@ -6856,15 +6856,15 @@
       "market_price": 3.6,
       "expected_price": 4.5943,
       "raw_diff": 0.99,
-      "residual_pct": -0.216412,
+      "residual_pct": -0.216414,
       "iq_score": 58.98,
       "cluster": "Pok\u00e9mon \u00b7 Shiny Rare",
       "dynamics": {
-        "demand_pressure": 1.875,
+        "demand_pressure": 1.2579,
         "supply_saturation": 1.0733,
         "active_listings": 157,
-        "sold_7d": 3.0,
-        "new_7d": 25.0,
+        "sold_7d": 2.0,
+        "new_7d": 24.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -6884,13 +6884,13 @@
       "signal": {
         "label": "Supply building",
         "tone": "cool",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 2% \u00b7 supply \u00d71.07",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 1% \u00b7 supply \u00d71.07",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "loosening",
           "price_pct": 0.0,
-          "demand_pressure": 1.875,
+          "demand_pressure": 1.2579,
           "supply_saturation": 1.0733
         }
       },
@@ -6909,17 +6909,17 @@
       "image_small": "https://images.pokemontcg.io/sv4pt5/191.png",
       "image_large": "https://images.pokemontcg.io/sv4pt5/191_hires.png",
       "market_price": 9.66,
-      "expected_price": 9.3726,
+      "expected_price": 9.3698,
       "raw_diff": -0.29,
-      "residual_pct": 0.030664,
+      "residual_pct": 0.030967,
       "iq_score": 71.38,
       "cluster": "Pok\u00e9mon \u00b7 Shiny Rare",
       "dynamics": {
-        "demand_pressure": 4.8544,
+        "demand_pressure": 3.9216,
         "supply_saturation": 0.9301,
         "active_listings": 98,
-        "sold_7d": 5.0,
-        "new_7d": 11.0,
+        "sold_7d": 4.0,
+        "new_7d": 10.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -6939,13 +6939,13 @@
       "signal": {
         "label": "Demand building",
         "tone": "warm",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 5% \u00b7 supply \u00d70.93",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 4% \u00b7 supply \u00d70.93",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "tightening",
           "price_pct": 0.0,
-          "demand_pressure": 4.8544,
+          "demand_pressure": 3.9216,
           "supply_saturation": 0.9301
         }
       },
@@ -6964,17 +6964,17 @@
       "image_small": "https://images.scrydex.com/pokemon/me2pt5-235/small",
       "image_large": "https://images.scrydex.com/pokemon/me2pt5-235/large",
       "market_price": 3.07,
-      "expected_price": 5.5533,
+      "expected_price": 5.5475,
       "raw_diff": 2.48,
-      "residual_pct": -0.44718,
+      "residual_pct": -0.4466,
       "iq_score": 66.11,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 7.4866,
+        "demand_pressure": 4.4199,
         "supply_saturation": 1.0695,
         "active_listings": 173,
-        "sold_7d": 14.0,
-        "new_7d": 17.0,
+        "sold_7d": 8.0,
+        "new_7d": 7.0,
         "status": "ok",
         "basis": {
           "days": 166,
@@ -6994,13 +6994,13 @@
       "signal": {
         "label": "Cooling \u2014 price and demand sliding",
         "tone": "cold",
-        "detail": "price -14.0% (7d) \u00b7 sell-through 7% \u00b7 supply \u00d71.07",
+        "detail": "price -14.0% (7d) \u00b7 sell-through 4% \u00b7 supply \u00d71.07",
         "confidence": "full",
         "basis": {
           "price_state": "down",
           "market_state": "loosening",
           "price_pct": -14.01,
-          "demand_pressure": 7.4866,
+          "demand_pressure": 4.4199,
           "supply_saturation": 1.0695
         }
       },
@@ -7018,18 +7018,18 @@
       "number": "87",
       "image_small": "https://images.scrydex.com/pokemon/me4-87/small",
       "image_large": "https://images.scrydex.com/pokemon/me4-87/large",
-      "market_price": 2.12,
-      "expected_price": 3.0471,
-      "raw_diff": 0.93,
-      "residual_pct": -0.304259,
+      "market_price": 2.5,
+      "expected_price": 3.0448,
+      "raw_diff": 0.54,
+      "residual_pct": -0.178921,
       "iq_score": 53.9,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 10.9589,
+        "demand_pressure": 8.4507,
         "supply_saturation": 0.9306,
         "active_listings": 130,
-        "sold_7d": 16.0,
-        "new_7d": 12.0,
+        "sold_7d": 12.0,
+        "new_7d": 5.0,
         "status": "ok",
         "basis": {
           "days": 167,
@@ -7040,22 +7040,22 @@
         }
       },
       "price_move": {
-        "pct": -11.67,
+        "pct": 4.17,
         "days": 7,
         "from_price": 2.4,
-        "to_price": 2.12,
+        "to_price": 2.5,
         "n": 168
       },
       "signal": {
-        "label": "Opportunity \u2014 dipping with firm demand",
-        "tone": "opportunity",
-        "detail": "price -11.7% (7d) \u00b7 sell-through 11% \u00b7 supply \u00d70.93",
+        "label": "Heating up",
+        "tone": "hot",
+        "detail": "price +4.2% (7d) \u00b7 sell-through 8% \u00b7 supply \u00d70.93",
         "confidence": "full",
         "basis": {
-          "price_state": "down",
+          "price_state": "up",
           "market_state": "tightening",
-          "price_pct": -11.67,
-          "demand_pressure": 10.9589,
+          "price_pct": 4.17,
+          "demand_pressure": 8.4507,
           "supply_saturation": 0.9306
         }
       },
@@ -7074,17 +7074,17 @@
       "image_small": "https://images.pokemontcg.io/sv6pt5/77.png",
       "image_large": "https://images.pokemontcg.io/sv6pt5/77_hires.png",
       "market_price": 16.67,
-      "expected_price": 12.7996,
-      "raw_diff": -3.87,
-      "residual_pct": 0.302385,
+      "expected_price": 12.7943,
+      "raw_diff": -3.88,
+      "residual_pct": 0.302925,
       "iq_score": 63.11,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 3.937,
+        "demand_pressure": 3.1746,
         "supply_saturation": 1.0658,
         "active_listings": 122,
-        "sold_7d": 5.0,
-        "new_7d": 12.0,
+        "sold_7d": 4.0,
+        "new_7d": 10.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -7104,13 +7104,13 @@
       "signal": {
         "label": "Supply building",
         "tone": "cool",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 4% \u00b7 supply \u00d71.07",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 3% \u00b7 supply \u00d71.07",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "loosening",
           "price_pct": 0.0,
-          "demand_pressure": 3.937,
+          "demand_pressure": 3.1746,
           "supply_saturation": 1.0658
         }
       },
@@ -7129,17 +7129,17 @@
       "image_small": "https://images.pokemontcg.io/sv4pt5/149.png",
       "image_large": "https://images.pokemontcg.io/sv4pt5/149_hires.png",
       "market_price": 8.55,
-      "expected_price": 6.1071,
+      "expected_price": 6.1064,
       "raw_diff": -2.44,
-      "residual_pct": 0.399999,
+      "residual_pct": 0.400161,
       "iq_score": 63.93,
       "cluster": "Pok\u00e9mon \u00b7 Shiny Rare",
       "dynamics": {
-        "demand_pressure": 9.0909,
+        "demand_pressure": 8.2569,
         "supply_saturation": 0.9342,
         "active_listings": 100,
-        "sold_7d": 10.0,
-        "new_7d": 12.0,
+        "sold_7d": 9.0,
+        "new_7d": 11.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -7159,13 +7159,13 @@
       "signal": {
         "label": "Demand building",
         "tone": "warm",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 9% \u00b7 supply \u00d70.93",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 8% \u00b7 supply \u00d70.93",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "tightening",
           "price_pct": 0.0,
-          "demand_pressure": 9.0909,
+          "demand_pressure": 8.2569,
           "supply_saturation": 0.9342
         }
       },
@@ -7184,17 +7184,17 @@
       "image_small": "https://images.scrydex.com/pokemon/me2pt5-247/small",
       "image_large": "https://images.scrydex.com/pokemon/me2pt5-247/large",
       "market_price": 4.76,
-      "expected_price": 4.6671,
-      "raw_diff": -0.09,
-      "residual_pct": 0.019902,
+      "expected_price": 4.663,
+      "raw_diff": -0.1,
+      "residual_pct": 0.020803,
       "iq_score": 60.71,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 16.8224,
+        "demand_pressure": 8.2474,
         "supply_saturation": 1.0656,
         "active_listings": 178,
-        "sold_7d": 36.0,
-        "new_7d": 78.0,
+        "sold_7d": 16.0,
+        "new_7d": 43.0,
         "status": "ok",
         "basis": {
           "days": 166,
@@ -7212,15 +7212,15 @@
         "n": 166
       },
       "signal": {
-        "label": "Rising \u2014 no clear market driver",
-        "tone": "warm",
-        "detail": "price +7.7% (7d) \u00b7 sell-through 17% \u00b7 supply \u00d71.07",
+        "label": "Overextended \u2014 price up, supply building",
+        "tone": "caution",
+        "detail": "price +7.7% (7d) \u00b7 sell-through 8% \u00b7 supply \u00d71.07",
         "confidence": "full",
         "basis": {
           "price_state": "up",
-          "market_state": "steady",
+          "market_state": "loosening",
           "price_pct": 7.69,
-          "demand_pressure": 16.8224,
+          "demand_pressure": 8.2474,
           "supply_saturation": 1.0656
         }
       },
@@ -7241,15 +7241,15 @@
       "market_price": 4.46,
       "expected_price": 4.6083,
       "raw_diff": 0.15,
-      "residual_pct": -0.032188,
+      "residual_pct": -0.032189,
       "iq_score": 59.04,
       "cluster": "Pok\u00e9mon \u00b7 Shiny Rare",
       "dynamics": {
-        "demand_pressure": 3.871,
+        "demand_pressure": 3.2468,
         "supply_saturation": 0.9355,
         "active_listings": 149,
-        "sold_7d": 6.0,
-        "new_7d": 6.0,
+        "sold_7d": 5.0,
+        "new_7d": 4.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -7269,13 +7269,13 @@
       "signal": {
         "label": "Demand building",
         "tone": "warm",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 4% \u00b7 supply \u00d70.94",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 3% \u00b7 supply \u00d70.94",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "tightening",
           "price_pct": 0.0,
-          "demand_pressure": 3.871,
+          "demand_pressure": 3.2468,
           "supply_saturation": 0.9355
         }
       },
@@ -7293,18 +7293,18 @@
       "number": "95",
       "image_small": "https://images.scrydex.com/pokemon/me3-95/small",
       "image_large": "https://images.scrydex.com/pokemon/me3-95/large",
-      "market_price": 3.09,
-      "expected_price": 4.846,
-      "raw_diff": 1.76,
-      "residual_pct": -0.36236,
+      "market_price": 2.71,
+      "expected_price": 4.8408,
+      "raw_diff": 2.13,
+      "residual_pct": -0.440178,
       "iq_score": 65.41,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 3.6036,
+        "demand_pressure": 2.7273,
         "supply_saturation": 0.936,
         "active_listings": 107,
-        "sold_7d": 4.0,
-        "new_7d": 3.0,
+        "sold_7d": 3.0,
+        "new_7d": 1.0,
         "status": "ok",
         "basis": {
           "days": 164,
@@ -7315,22 +7315,22 @@
         }
       },
       "price_move": {
-        "pct": -5.5,
+        "pct": -17.13,
         "days": 7,
         "from_price": 3.27,
-        "to_price": 3.09,
+        "to_price": 2.71,
         "n": 164
       },
       "signal": {
         "label": "Opportunity \u2014 dipping with firm demand",
         "tone": "opportunity",
-        "detail": "price -5.5% (7d) \u00b7 sell-through 4% \u00b7 supply \u00d70.94",
+        "detail": "price -17.1% (7d) \u00b7 sell-through 3% \u00b7 supply \u00d70.94",
         "confidence": "full",
         "basis": {
           "price_state": "down",
           "market_state": "tightening",
-          "price_pct": -5.5,
-          "demand_pressure": 3.6036,
+          "price_pct": -17.13,
+          "demand_pressure": 2.7273,
           "supply_saturation": 0.936
         }
       },
@@ -7349,17 +7349,17 @@
       "image_small": "https://images.pokemontcg.io/sv8/238.png",
       "image_large": "https://images.pokemontcg.io/sv8/238_hires.png",
       "market_price": 274.44,
-      "expected_price": 262.0808,
-      "raw_diff": -12.36,
-      "residual_pct": 0.047158,
+      "expected_price": 262.0108,
+      "raw_diff": -12.43,
+      "residual_pct": 0.047438,
       "iq_score": 85.99,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 12.3711,
+        "demand_pressure": 8.6022,
         "supply_saturation": 1.0635,
         "active_listings": 85,
-        "sold_7d": 12.0,
-        "new_7d": 16.0,
+        "sold_7d": 8.0,
+        "new_7d": 9.0,
         "status": "ok",
         "basis": {
           "days": 176,
@@ -7379,13 +7379,13 @@
       "signal": {
         "label": "Supply building",
         "tone": "cool",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 12% \u00b7 supply \u00d71.06",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 9% \u00b7 supply \u00d71.06",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "loosening",
           "price_pct": 0.0,
-          "demand_pressure": 12.3711,
+          "demand_pressure": 8.6022,
           "supply_saturation": 1.0635
         }
       },
@@ -7404,17 +7404,17 @@
       "image_small": "https://images.pokemontcg.io/sv6/169.png",
       "image_large": "https://images.pokemontcg.io/sv6/169_hires.png",
       "market_price": 7.87,
-      "expected_price": 12.0502,
+      "expected_price": 12.0481,
       "raw_diff": 4.18,
-      "residual_pct": -0.346897,
+      "residual_pct": -0.346785,
       "iq_score": 58.24,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 4.9724,
+        "demand_pressure": 2.2727,
         "supply_saturation": 1.0634,
         "active_listings": 172,
-        "sold_7d": 9.0,
-        "new_7d": 30.0,
+        "sold_7d": 4.0,
+        "new_7d": 21.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -7434,13 +7434,13 @@
       "signal": {
         "label": "Supply building",
         "tone": "cool",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 5% \u00b7 supply \u00d71.06",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 2% \u00b7 supply \u00d71.06",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "loosening",
           "price_pct": 0.0,
-          "demand_pressure": 4.9724,
+          "demand_pressure": 2.2727,
           "supply_saturation": 1.0634
         }
       },
@@ -7459,17 +7459,17 @@
       "image_small": "https://images.pokemontcg.io/me1/133.png",
       "image_large": "https://images.pokemontcg.io/me1/133_hires.png",
       "market_price": 16.61,
-      "expected_price": 9.5494,
-      "raw_diff": -7.06,
-      "residual_pct": 0.739383,
+      "expected_price": 9.5375,
+      "raw_diff": -7.07,
+      "residual_pct": 0.741541,
       "iq_score": 76.82,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 17.4157,
+        "demand_pressure": 11.976,
         "supply_saturation": 1.0629,
         "active_listings": 147,
-        "sold_7d": 31.0,
-        "new_7d": 44.0,
+        "sold_7d": 20.0,
+        "new_7d": 27.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -7487,15 +7487,15 @@
         "n": 175
       },
       "signal": {
-        "label": "Quiet \u2014 no recent divergence",
-        "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 17% \u00b7 supply \u00d71.06",
+        "label": "Supply building",
+        "tone": "cool",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 12% \u00b7 supply \u00d71.06",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
-          "market_state": "steady",
+          "market_state": "loosening",
           "price_pct": 0.0,
-          "demand_pressure": 17.4157,
+          "demand_pressure": 11.976,
           "supply_saturation": 1.0629
         }
       },
@@ -7520,11 +7520,11 @@
       "iq_score": 75.83,
       "cluster": "Pok\u00e9mon \u00b7 Hyper Rare",
       "dynamics": {
-        "demand_pressure": 3.6364,
+        "demand_pressure": 1.8519,
         "supply_saturation": 1.0605,
         "active_listings": 106,
-        "sold_7d": 4.0,
-        "new_7d": 13.0,
+        "sold_7d": 2.0,
+        "new_7d": 10.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -7544,13 +7544,13 @@
       "signal": {
         "label": "Supply building",
         "tone": "cool",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 4% \u00b7 supply \u00d71.06",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 2% \u00b7 supply \u00d71.06",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "loosening",
           "price_pct": 0.0,
-          "demand_pressure": 3.6364,
+          "demand_pressure": 1.8519,
           "supply_saturation": 1.0605
         }
       },
@@ -7569,17 +7569,17 @@
       "image_small": "https://images.pokemontcg.io/sv3pt5/172.png",
       "image_large": "https://images.pokemontcg.io/sv3pt5/172_hires.png",
       "market_price": 16.1,
-      "expected_price": 24.3576,
-      "raw_diff": 8.26,
-      "residual_pct": -0.339015,
+      "expected_price": 24.3526,
+      "raw_diff": 8.25,
+      "residual_pct": -0.33888,
       "iq_score": 68.01,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 13.0769,
+        "demand_pressure": 8.871,
         "supply_saturation": 0.9413,
         "active_listings": 113,
-        "sold_7d": 17.0,
-        "new_7d": 36.0,
+        "sold_7d": 11.0,
+        "new_7d": 26.0,
         "status": "ok",
         "basis": {
           "days": 176,
@@ -7599,13 +7599,13 @@
       "signal": {
         "label": "Demand building",
         "tone": "warm",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 13% \u00b7 supply \u00d70.94",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 9% \u00b7 supply \u00d70.94",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "tightening",
           "price_pct": 0.0,
-          "demand_pressure": 13.0769,
+          "demand_pressure": 8.871,
           "supply_saturation": 0.9413
         }
       },
@@ -7624,17 +7624,17 @@
       "image_small": "https://images.scrydex.com/pokemon/me2pt5-246/small",
       "image_large": "https://images.scrydex.com/pokemon/me2pt5-246/large",
       "market_price": 3.57,
-      "expected_price": 6.3841,
+      "expected_price": 6.3765,
       "raw_diff": 2.81,
-      "residual_pct": -0.440797,
+      "residual_pct": -0.440134,
       "iq_score": 70.43,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 11.2745,
+        "demand_pressure": 6.701,
         "supply_saturation": 1.0581,
         "active_listings": 181,
-        "sold_7d": 23.0,
-        "new_7d": 55.0,
+        "sold_7d": 13.0,
+        "new_7d": 39.0,
         "status": "ok",
         "basis": {
           "days": 166,
@@ -7654,13 +7654,13 @@
       "signal": {
         "label": "Supply building",
         "tone": "cool",
-        "detail": "price -1.4% (7d) \u00b7 sell-through 11% \u00b7 supply \u00d71.06",
+        "detail": "price -1.4% (7d) \u00b7 sell-through 7% \u00b7 supply \u00d71.06",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "loosening",
           "price_pct": -1.38,
-          "demand_pressure": 11.2745,
+          "demand_pressure": 6.701,
           "supply_saturation": 1.0581
         }
       },
@@ -7678,18 +7678,18 @@
       "number": "122",
       "image_small": "https://images.scrydex.com/pokemon/me4-122/small",
       "image_large": "https://images.scrydex.com/pokemon/me4-122/large",
-      "market_price": 107.49,
-      "expected_price": 169.425,
-      "raw_diff": 61.94,
-      "residual_pct": -0.36556,
+      "market_price": 105.79,
+      "expected_price": 168.8327,
+      "raw_diff": 63.04,
+      "residual_pct": -0.373403,
       "iq_score": 84.73,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 16.1017,
+        "demand_pressure": 8.3333,
         "supply_saturation": 0.9432,
         "active_listings": 99,
-        "sold_7d": 19.0,
-        "new_7d": 31.0,
+        "sold_7d": 9.0,
+        "new_7d": 16.0,
         "status": "ok",
         "basis": {
           "days": 169,
@@ -7700,22 +7700,22 @@
         }
       },
       "price_move": {
-        "pct": 3.72,
+        "pct": 2.08,
         "days": 7,
         "from_price": 103.63,
-        "to_price": 107.49,
+        "to_price": 105.79,
         "n": 168
       },
       "signal": {
-        "label": "Heating up",
-        "tone": "hot",
-        "detail": "price +3.7% (7d) \u00b7 sell-through 16% \u00b7 supply \u00d70.94",
+        "label": "Demand building",
+        "tone": "warm",
+        "detail": "price +2.1% (7d) \u00b7 sell-through 8% \u00b7 supply \u00d70.94",
         "confidence": "full",
         "basis": {
-          "price_state": "up",
+          "price_state": "flat",
           "market_state": "tightening",
-          "price_pct": 3.72,
-          "demand_pressure": 16.1017,
+          "price_pct": 2.08,
+          "demand_pressure": 8.3333,
           "supply_saturation": 0.9432
         }
       },
@@ -7734,17 +7734,17 @@
       "image_small": "https://images.pokemontcg.io/sv3pt5/180.png",
       "image_large": "https://images.pokemontcg.io/sv3pt5/180_hires.png",
       "market_price": 12.08,
-      "expected_price": 20.828,
+      "expected_price": 20.8269,
       "raw_diff": 8.75,
-      "residual_pct": -0.420013,
+      "residual_pct": -0.419982,
       "iq_score": 63.15,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 24.6914,
+        "demand_pressure": 22.293,
         "supply_saturation": 1.0562,
         "active_listings": 122,
-        "sold_7d": 40.0,
-        "new_7d": 52.0,
+        "sold_7d": 35.0,
+        "new_7d": 44.0,
         "status": "ok",
         "basis": {
           "days": 176,
@@ -7764,13 +7764,13 @@
       "signal": {
         "label": "Quiet \u2014 no recent divergence",
         "tone": "neutral",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 25% \u00b7 supply \u00d71.06",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 22% \u00b7 supply \u00d71.06",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "steady",
           "price_pct": 0.0,
-          "demand_pressure": 24.6914,
+          "demand_pressure": 22.293,
           "supply_saturation": 1.0562
         }
       },
@@ -7789,17 +7789,17 @@
       "image_small": "https://images.scrydex.com/pokemon/me2pt5-278/small",
       "image_large": "https://images.scrydex.com/pokemon/me2pt5-278/large",
       "market_price": 16.96,
-      "expected_price": 17.1202,
-      "raw_diff": 0.16,
-      "residual_pct": -0.00936,
+      "expected_price": 17.0942,
+      "raw_diff": 0.13,
+      "residual_pct": -0.00785,
       "iq_score": 63.1,
       "cluster": "Pok\u00e9mon \u00b7 Special Illustration Rare",
       "dynamics": {
-        "demand_pressure": 8.4507,
+        "demand_pressure": 6.4748,
         "supply_saturation": 0.9443,
         "active_listings": 130,
-        "sold_7d": 12.0,
-        "new_7d": 9.0,
+        "sold_7d": 9.0,
+        "new_7d": 2.0,
         "status": "ok",
         "basis": {
           "days": 167,
@@ -7819,13 +7819,13 @@
       "signal": {
         "label": "Demand building",
         "tone": "warm",
-        "detail": "price -0.8% (7d) \u00b7 sell-through 8% \u00b7 supply \u00d70.94",
+        "detail": "price -0.8% (7d) \u00b7 sell-through 6% \u00b7 supply \u00d70.94",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "tightening",
           "price_pct": -0.76,
-          "demand_pressure": 8.4507,
+          "demand_pressure": 6.4748,
           "supply_saturation": 0.9443
         }
       },
@@ -7844,17 +7844,17 @@
       "image_small": "https://images.scrydex.com/pokemon/me2pt5-237/small",
       "image_large": "https://images.scrydex.com/pokemon/me2pt5-237/large",
       "market_price": 2.41,
-      "expected_price": 5.2956,
-      "raw_diff": 2.89,
-      "residual_pct": -0.544902,
+      "expected_price": 5.2902,
+      "raw_diff": 2.88,
+      "residual_pct": -0.544445,
       "iq_score": 64.63,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 5.5,
+        "demand_pressure": 0.5263,
         "supply_saturation": 1.053,
         "active_listings": 189,
-        "sold_7d": 11.0,
-        "new_7d": 30.0,
+        "sold_7d": 1.0,
+        "new_7d": 14.0,
         "status": "ok",
         "basis": {
           "days": 166,
@@ -7874,13 +7874,13 @@
       "signal": {
         "label": "Cooling \u2014 price and demand sliding",
         "tone": "cold",
-        "detail": "price -15.1% (7d) \u00b7 sell-through 6% \u00b7 supply \u00d71.05",
+        "detail": "price -15.1% (7d) \u00b7 sell-through 1% \u00b7 supply \u00d71.05",
         "confidence": "full",
         "basis": {
           "price_state": "down",
           "market_state": "loosening",
           "price_pct": -15.14,
-          "demand_pressure": 5.5,
+          "demand_pressure": 0.5263,
           "supply_saturation": 1.053
         }
       },
@@ -7899,17 +7899,17 @@
       "image_small": "https://images.pokemontcg.io/sv9/164.png",
       "image_large": "https://images.pokemontcg.io/sv9/164_hires.png",
       "market_price": 4.03,
-      "expected_price": 9.2107,
-      "raw_diff": 5.18,
-      "residual_pct": -0.562466,
+      "expected_price": 9.204,
+      "raw_diff": 5.17,
+      "residual_pct": -0.562149,
       "iq_score": 66.63,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 7.3684,
+        "demand_pressure": 3.2967,
         "supply_saturation": 1.0528,
         "active_listings": 176,
-        "sold_7d": 14.0,
-        "new_7d": 14.0,
+        "sold_7d": 6.0,
+        "new_7d": 0.0,
         "status": "ok",
         "basis": {
           "days": 174,
@@ -7929,13 +7929,13 @@
       "signal": {
         "label": "Supply building",
         "tone": "cool",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 7% \u00b7 supply \u00d71.05",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 3% \u00b7 supply \u00d71.05",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "loosening",
           "price_pct": 0.0,
-          "demand_pressure": 7.3684,
+          "demand_pressure": 3.2967,
           "supply_saturation": 1.0528
         }
       },
@@ -7954,17 +7954,17 @@
       "image_small": "https://images.scrydex.com/pokemon/me2pt5-228/small",
       "image_large": "https://images.scrydex.com/pokemon/me2pt5-228/large",
       "market_price": 3.03,
-      "expected_price": 5.414,
+      "expected_price": 5.4085,
       "raw_diff": 2.38,
-      "residual_pct": -0.44034,
+      "residual_pct": -0.439766,
       "iq_score": 65.32,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 7.3298,
+        "demand_pressure": 3.2787,
         "supply_saturation": 1.0522,
         "active_listings": 177,
-        "sold_7d": 14.0,
-        "new_7d": 33.0,
+        "sold_7d": 6.0,
+        "new_7d": 19.0,
         "status": "ok",
         "basis": {
           "days": 166,
@@ -7984,13 +7984,13 @@
       "signal": {
         "label": "Cooling \u2014 price and demand sliding",
         "tone": "cold",
-        "detail": "price -6.5% (7d) \u00b7 sell-through 7% \u00b7 supply \u00d71.05",
+        "detail": "price -6.5% (7d) \u00b7 sell-through 3% \u00b7 supply \u00d71.05",
         "confidence": "full",
         "basis": {
           "price_state": "down",
           "market_state": "loosening",
           "price_pct": -6.48,
-          "demand_pressure": 7.3298,
+          "demand_pressure": 3.2787,
           "supply_saturation": 1.0522
         }
       },
@@ -8009,17 +8009,17 @@
       "image_small": "https://images.pokemontcg.io/sv8/214.png",
       "image_large": "https://images.pokemontcg.io/sv8/214_hires.png",
       "market_price": 4.04,
-      "expected_price": 11.4374,
-      "raw_diff": 7.4,
-      "residual_pct": -0.646772,
+      "expected_price": 11.4309,
+      "raw_diff": 7.39,
+      "residual_pct": -0.646573,
       "iq_score": 65.56,
       "cluster": "Pok\u00e9mon \u00b7 Illustration Rare",
       "dynamics": {
-        "demand_pressure": 7.6142,
+        "demand_pressure": 6.6667,
         "supply_saturation": 1.0519,
         "active_listings": 182,
-        "sold_7d": 15.0,
-        "new_7d": 37.0,
+        "sold_7d": 13.0,
+        "new_7d": 33.0,
         "status": "ok",
         "basis": {
           "days": 175,
@@ -8039,13 +8039,13 @@
       "signal": {
         "label": "Supply building",
         "tone": "cool",
-        "detail": "price +0.0% (7d) \u00b7 sell-through 8% \u00b7 supply \u00d71.05",
+        "detail": "price +0.0% (7d) \u00b7 sell-through 7% \u00b7 supply \u00d71.05",
         "confidence": "full",
         "basis": {
           "price_state": "flat",
           "market_state": "loosening",
           "price_pct": 0.0,
-          "demand_pressure": 7.6142,
+          "demand_pressure": 6.6667,
           "supply_saturation": 1.0519
         }
       },
