@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "products": {
     "668496": {
       "label": "Ascended Heroes ETB",
       "group": 24541,
-      "latest": 134.18,
-      "trend_30d": 0.0585,
-      "trend_90d": -0.0699,
+      "latest": 132.9,
+      "trend_30d": 0.0543,
+      "trend_90d": -0.1274,
       "series": [
         {
           "date": "2025-12-18",
@@ -795,15 +795,19 @@
         {
           "date": "2026-12-18",
           "market": 134.18
+        },
+        {
+          "date": "2026-12-19",
+          "market": 132.9
         }
       ]
     },
     "668497": {
       "label": "Pokémon Center Ascended Heroes ETB",
       "group": 24541,
-      "latest": 293.98,
-      "trend_30d": 0.0434,
-      "trend_90d": -0.2196,
+      "latest": 310.22,
+      "trend_30d": 0.0953,
+      "trend_90d": -0.1648,
       "series": [
         {
           "date": "2025-12-25",
@@ -1588,15 +1592,19 @@
         {
           "date": "2026-12-18",
           "market": 293.98
+        },
+        {
+          "date": "2026-12-19",
+          "market": 310.22
         }
       ]
     },
     "668541": {
       "label": "Ascended Heroes Booster Bundle",
       "group": 24541,
-      "latest": 74.15,
-      "trend_30d": -0.0523,
-      "trend_90d": -0.1588,
+      "latest": 78.78,
+      "trend_30d": 0.0068,
+      "trend_90d": -0.0784,
       "series": [
         {
           "date": "2026-07-07",
@@ -2237,15 +2245,19 @@
         {
           "date": "2026-12-18",
           "market": 74.15
+        },
+        {
+          "date": "2026-12-19",
+          "market": 78.78
         }
       ]
     },
     "593355": {
       "label": "Prismatic Evolutions ETB",
       "group": 23821,
-      "latest": 120.02,
-      "trend_30d": 0.0913,
-      "trend_90d": -0.1419,
+      "latest": 121.65,
+      "trend_30d": 0.0728,
+      "trend_90d": -0.1281,
       "series": [
         {
           "date": "2024-11-07",
@@ -3266,6 +3278,10 @@
         {
           "date": "2026-12-18",
           "market": 120.02
+        },
+        {
+          "date": "2026-12-19",
+          "market": 121.65
         }
       ]
     },
@@ -3273,8 +3289,8 @@
       "label": "Pokémon Center Prismatic Evolutions ETB",
       "group": 23821,
       "latest": 371.24,
-      "trend_30d": 0.0407,
-      "trend_90d": -0.0982,
+      "trend_30d": 0.0691,
+      "trend_90d": -0.1001,
       "series": [
         {
           "date": "2024-11-14",
@@ -4291,15 +4307,19 @@
         {
           "date": "2026-12-18",
           "market": 371.24
+        },
+        {
+          "date": "2026-12-19",
+          "market": 371.24
         }
       ]
     },
     "630689": {
       "label": "White Flare ETB",
       "group": 24326,
-      "latest": 146.68,
-      "trend_30d": 0.0496,
-      "trend_90d": -0.0449,
+      "latest": 146.16,
+      "trend_30d": 0.0605,
+      "trend_90d": -0.0319,
       "series": [
         {
           "date": "2025-05-15",
@@ -5212,15 +5232,19 @@
         {
           "date": "2026-12-18",
           "market": 146.68
+        },
+        {
+          "date": "2026-12-19",
+          "market": 146.16
         }
       ]
     },
     "630688": {
       "label": "Pokémon Center White Flare ETB",
       "group": 24326,
-      "latest": 233.69,
-      "trend_30d": -0.0272,
-      "trend_90d": -0.0139,
+      "latest": 250.13,
+      "trend_30d": 0.0413,
+      "trend_90d": 0.0554,
       "series": [
         {
           "date": "2025-05-29",
@@ -6125,15 +6149,19 @@
         {
           "date": "2026-12-18",
           "market": 233.69
+        },
+        {
+          "date": "2026-12-19",
+          "market": 250.13
         }
       ]
     },
     "630696": {
       "label": "White Flare Booster Bundle",
       "group": 24326,
-      "latest": 87.74,
-      "trend_30d": -0.0429,
-      "trend_90d": -0.0354,
+      "latest": 86.86,
+      "trend_30d": -0.0478,
+      "trend_90d": -0.0546,
       "series": [
         {
           "date": "2026-07-07",
@@ -6774,15 +6802,19 @@
         {
           "date": "2026-12-18",
           "market": 87.74
+        },
+        {
+          "date": "2026-12-19",
+          "market": 86.86
         }
       ]
     },
     "630686": {
       "label": "Black Bolt ETB",
       "group": 24325,
-      "latest": 161.52,
-      "trend_30d": 0.0646,
-      "trend_90d": -0.0422,
+      "latest": 162.02,
+      "trend_30d": 0.0713,
+      "trend_90d": -0.0397,
       "series": [
         {
           "date": "2026-07-07",
@@ -7423,15 +7455,19 @@
         {
           "date": "2026-12-18",
           "market": 161.52
+        },
+        {
+          "date": "2026-12-19",
+          "market": 162.02
         }
       ]
     },
     "630687": {
       "label": "Pokémon Center Black Bolt ETB",
       "group": 24325,
-      "latest": 237.42,
-      "trend_30d": -0.0834,
-      "trend_90d": -0.1388,
+      "latest": 241.83,
+      "trend_30d": -0.0634,
+      "trend_90d": -0.1253,
       "series": [
         {
           "date": "2026-07-07",
@@ -8072,15 +8108,19 @@
         {
           "date": "2026-12-18",
           "market": 237.42
+        },
+        {
+          "date": "2026-12-19",
+          "market": 241.83
         }
       ]
     },
     "630431": {
       "label": "Black Bolt Booster Bundle",
       "group": 24325,
-      "latest": 102.62,
-      "trend_30d": 0.0849,
-      "trend_90d": 0.021,
+      "latest": 102.66,
+      "trend_30d": 0.0895,
+      "trend_90d": 0.0177,
       "series": [
         {
           "date": "2026-07-07",
@@ -8721,15 +8761,19 @@
         {
           "date": "2026-12-18",
           "market": 102.62
+        },
+        {
+          "date": "2026-12-19",
+          "market": 102.66
         }
       ]
     },
     "704143": {
       "label": "30th Celebration ETB",
       "group": 24722,
-      "latest": 115.38,
-      "trend_30d": 0.0434,
-      "trend_90d": -0.3461,
+      "latest": 115.83,
+      "trend_30d": 0.089,
+      "trend_90d": -0.3269,
       "series": [
         {
           "date": "2026-07-07",
@@ -9370,15 +9414,19 @@
         {
           "date": "2026-12-18",
           "market": 115.38
+        },
+        {
+          "date": "2026-12-19",
+          "market": 115.83
         }
       ]
     },
     "704190": {
       "label": "30th Celebration UPC [Day]",
       "group": 24722,
-      "latest": 309.74,
-      "trend_30d": -0.0283,
-      "trend_90d": -0.4345,
+      "latest": 301.76,
+      "trend_30d": -0.0523,
+      "trend_90d": -0.4629,
       "series": [
         {
           "date": "2026-07-07",
@@ -10019,15 +10067,19 @@
         {
           "date": "2026-12-18",
           "market": 309.74
+        },
+        {
+          "date": "2026-12-19",
+          "market": 301.76
         }
       ]
     },
     "704191": {
       "label": "30th Celebration UPC [Night]",
       "group": 24722,
-      "latest": 323.12,
-      "trend_30d": -0.0937,
-      "trend_90d": -0.5223,
+      "latest": 322.93,
+      "trend_30d": -0.0553,
+      "trend_90d": -0.528,
       "series": [
         {
           "date": "2026-07-07",
@@ -10668,6 +10720,10 @@
         {
           "date": "2026-12-18",
           "market": 323.12
+        },
+        {
+          "date": "2026-12-19",
+          "market": 322.93
         }
       ]
     },
@@ -10675,7 +10731,7 @@
       "label": "151 ETB",
       "group": 23237,
       "latest": 481.08,
-      "trend_30d": -0.0108,
+      "trend_30d": -0.01,
       "trend_90d": -0.0577,
       "series": [
         {
@@ -11845,15 +11901,19 @@
         {
           "date": "2026-12-18",
           "market": 481.08
+        },
+        {
+          "date": "2026-12-19",
+          "market": 481.08
         }
       ]
     },
     "501999": {
       "label": "Pokémon Center 151 ETB",
       "group": 23237,
-      "latest": 988.29,
-      "trend_30d": -0.0995,
-      "trend_90d": -0.2358,
+      "latest": 1005.13,
+      "trend_30d": -0.0842,
+      "trend_90d": -0.2175,
       "series": [
         {
           "date": "2024-02-08",
@@ -13022,15 +13082,19 @@
         {
           "date": "2026-12-18",
           "market": 988.29
+        },
+        {
+          "date": "2026-12-19",
+          "market": 1005.13
         }
       ]
     },
     "502000": {
       "label": "151 Booster Bundle",
       "group": 23237,
-      "latest": 176.2,
-      "trend_30d": 0.0612,
-      "trend_90d": 0.0733,
+      "latest": 172.48,
+      "trend_30d": 0.0405,
+      "trend_90d": 0.069,
       "series": [
         {
           "date": "2026-07-07",
@@ -13671,6 +13735,10 @@
         {
           "date": "2026-12-18",
           "market": 176.2
+        },
+        {
+          "date": "2026-12-19",
+          "market": 172.48
         }
       ]
     },
@@ -13678,8 +13746,8 @@
       "label": "Surging Sparks ETB",
       "group": 23651,
       "latest": 129.63,
-      "trend_30d": 0.0802,
-      "trend_90d": 0.0345,
+      "trend_30d": 0.073,
+      "trend_90d": 0.0264,
       "series": [
         {
           "date": "2024-09-05",
@@ -14727,6 +14795,10 @@
         },
         {
           "date": "2026-12-18",
+          "market": 129.63
+        },
+        {
+          "date": "2026-12-19",
           "market": 129.63
         }
       ]
@@ -15777,15 +15849,19 @@
         {
           "date": "2026-12-18",
           "market": 230.29
+        },
+        {
+          "date": "2026-12-19",
+          "market": 230.29
         }
       ]
     },
     "692949": {
       "label": "Pokémon Center Pitch Black ETB",
       "group": 24688,
-      "latest": 109.89,
-      "trend_30d": 0.0203,
-      "trend_90d": -0.1019,
+      "latest": 109.37,
+      "trend_30d": 0.0107,
+      "trend_90d": -0.0868,
       "series": [
         {
           "date": "2026-05-07",
@@ -16486,6 +16562,10 @@
         {
           "date": "2026-12-18",
           "market": 109.89
+        },
+        {
+          "date": "2026-12-19",
+          "market": 109.37
         }
       ]
     }
