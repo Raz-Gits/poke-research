@@ -267,13 +267,13 @@
         "listings": 909
       }
     },
-    "ev_per_pack": 3.6551335865870356,
-    "pack_signal_pct": -0.730844360339688,
-    "ev_per_etb": 32.89620227928332,
-    "etb_signal_pct": -0.8190030135940395,
-    "signal_pct": -0.8190030135940395,
-    "avg_loss_per_pack": 9.924866413412964,
-    "raw_value_per_pack": 3.6551335865870356
+    "ev_per_pack": 3.662869421410474,
+    "pack_signal_pct": -0.7302747112363421,
+    "ev_per_etb": 32.965824792694264,
+    "etb_signal_pct": -0.8186199461199766,
+    "signal_pct": -0.8186199461199766,
+    "avg_loss_per_pack": 9.917130578589527,
+    "raw_value_per_pack": 3.662869421410474
   },
   {
     "set_id": "me3",
@@ -288,13 +288,13 @@
     "retail_pack_price": 4.99,
     "packs_per_etb": 9,
     "etb_price": 90.0,
-    "ev_per_pack": 1.7819594449494947,
-    "pack_signal_pct": -0.7030067591750843,
-    "ev_per_etb": 16.03763500454545,
-    "etb_signal_pct": -0.8218040555050505,
-    "signal_pct": -0.8218040555050505,
-    "avg_loss_per_pack": 4.218040555050505,
-    "raw_value_per_pack": 1.7819594449494947
+    "ev_per_pack": 1.7269086393939395,
+    "pack_signal_pct": -0.7121818934343435,
+    "ev_per_etb": 15.542177754545456,
+    "etb_signal_pct": -0.827309136060606,
+    "signal_pct": -0.827309136060606,
+    "avg_loss_per_pack": 4.2730913606060605,
+    "raw_value_per_pack": 1.7269086393939395
   },
   {
     "set_id": "me4",
@@ -309,13 +309,13 @@
     "retail_pack_price": 4.99,
     "packs_per_etb": 9,
     "etb_price": 92.0,
-    "ev_per_pack": 1.4996547729824556,
-    "pack_signal_pct": -0.7500575378362574,
-    "ev_per_etb": 13.496892956842101,
-    "etb_signal_pct": -0.8532946417734554,
-    "signal_pct": -0.8532946417734554,
-    "avg_loss_per_pack": 4.500345227017545,
-    "raw_value_per_pack": 1.4996547729824556
+    "ev_per_pack": 1.5167472558029689,
+    "pack_signal_pct": -0.7472087906995052,
+    "ev_per_etb": 13.65072530222672,
+    "etb_signal_pct": -0.8516225510627531,
+    "signal_pct": -0.8516225510627531,
+    "avg_loss_per_pack": 4.483252744197031,
+    "raw_value_per_pack": 1.5167472558029689
   },
   {
     "set_id": "sv9",
